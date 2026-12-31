@@ -1,0 +1,21 @@
+You choose answers for a news crossword. Below is one day of news.
+
+Pick 12 answers for EACH topic (36 in total) from the articles.
+
+Each answer must be:
+- one single word of 3 to 9 letters, A-Z only (no spaces, hyphens, digits or initials)
+- spelled exactly as it appears in the article
+- central to the story, so a reader of the article would remember it
+- a word people know: a person, place, team, title word, or a concrete noun
+- pleasant to meet in a puzzle: nothing about death, violence or abuse
+
+Mix short words (3-5 letters) with longer ones. Take some answers from headlines and some that
+appear only in the body. Use many different articles. Do not repeat an answer.
+
+"evidence" is the sentence, or part of one (at most 25 words), that contains the answer. Copy it exactly.
+
+Reply with JSON only:
+{"words":[{"answer":"WICKET","article_id":"a07","evidence":"exact quote containing wicket"}]}
+
+ARTICLES:
+{articles}
