@@ -1,0 +1,38 @@
+{
+  "version": 0,
+  "cells": {
+    "full|headline|direct": {
+      "solved": 0,
+      "tried": 0
+    },
+    "full|headline|oblique": {
+      "solved": 0,
+      "tried": 0
+    },
+    "full|body|direct": {
+      "solved": 0,
+      "tried": 0
+    },
+    "full|body|oblique": {
+      "solved": 0,
+      "tried": 0
+    },
+    "headlines|headline|direct": {
+      "solved": 0,
+      "tried": 0
+    },
+    "headlines|headline|oblique": {
+      "solved": 0,
+      "tried": 0
+    },
+    "headlines|body|direct": {
+      "solved": 0,
+      "tried": 0
+    },
+    "headlines|body|oblique": {
+      "solved": 0,
+      "tried": 0
+    }
+  },
+  "lessons": []
+}

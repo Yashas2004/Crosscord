@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "dev-2",
+  "news_date": "2026-12-18",
+  "grid": [
+    "#A###N##W",
+    "#BACHELOR",
+    "#U###W##I",
+    "#####C##G",
+    "#W#BRANCH",
+    "#A###S##T",
+    "#GROWTH##",
+    "#E###L###",
+    "##MUSEUM#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "ABU",
+      "clue": "City hosting the museum’s billion‑dollar new branch",
+      "topic": "entertainment",
+      "source": {
+        "title": "Guggenheim museum lays off dozens in New York, days after opening $1bn Abu Dhabi outpost",
+        "url": "https://www.theguardian.com/culture/2026/dec/18/guggenheim-museum-new-york-layoffs",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "NEWCASTLE",
+      "clue": "Northern English club traveling to face London side at Gtech",
+      "topic": "sports",
+      "source": {
+        "title": "Premier League team news: predicted lineups for the weekend action",
+        "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-team-news-predicted-lineups-for-the-weekend-action",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "WRIGHT",
+      "clue": "Architect behind the museum’s iconic spiraling structure",
+      "topic": "entertainment",
+      "source": {
+        "title": "Guggenheim museum lays off dozens in New York, days after opening $1bn Abu Dhabi outpost",
+        "url": "https://www.theguardian.com/culture/2026/dec/18/guggenheim-museum-new-york-layoffs",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "BACHELOR",
+      "clue": "Handsome TV matchmaker steering single hopefuls toward romance",
+      "topic": "sports",
+      "source": {
+        "title": "You went to a game with your partner. Now your relationship is a reality TV show",
+        "url": "https://www.theguardian.com/sport/2026/dec/18/sports-tv-viral-couples-kiss-cam-fan-privacy",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 2,
+      "answer": "WAGE",
+      "clue": "Pay amount contested by detained migrants in prison lawsuit",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Immigrant detainees sue ICE contractor over wages as low as $3 a shift",
+        "url": "https://www.theguardian.com/us-news/2026/dec/18/corecivic-lawsuit-wage-theft",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "BRANCH",
+      "clue": "State division of civil‑rights group defending immigrant detainees",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Immigrant detainees sue ICE contractor over wages as low as $3 a shift",
+        "url": "https://www.theguardian.com/us-news/2026/dec/18/corecivic-lawsuit-wage-theft",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "GROWTH",
+      "clue": "Goal to boost museum’s expansion amid shifting cultural scene",
+      "topic": "entertainment",
+      "source": {
+        "title": "Guggenheim museum lays off dozens in New York, days after opening $1bn Abu Dhabi outpost",
+        "url": "https://www.theguardian.com/culture/2026/dec/18/guggenheim-museum-new-york-layoffs",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "MUSEUM",
+      "clue": "New York art institution cutting thirty‑six jobs",
+      "topic": "entertainment",
+      "source": {
+        "title": "Guggenheim museum lays off dozens in New York, days after opening $1bn Abu Dhabi outpost",
+        "url": "https://www.theguardian.com/culture/2026/dec/18/guggenheim-museum-new-york-layoffs",
+        "published_date": "2026-12-18"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "ABU"
+        },
+        {
+          "word": "2D",
+          "guess": "NEWCASTLE"
+        },
+        {
+          "word": "3D",
+          "guess": "WRIGHT"
+        },
+        {
+          "word": "5D",
+          "guess": "WAGE"
+        },
+        {
+          "word": "8A",
+          "guess": "MUSEUM"
+        },
+        {
+          "word": "7A",
+          "guess": "BUDGET"
+        },
+        {
+          "word": "6A",
+          "guess": "BRANCH"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "ABU"
+        },
+        {
+          "word": "3D",
+          "guess": "WRIGHT"
+        },
+        {
+          "word": "7A",
+          "guess": "GROWTH"
+        },
+        {
+          "word": "4A",
+          "guess": "BACHELOR"
+        },
+        {
+          "word": "5D",
+          "guess": "WAGE"
+        },
+        {
+          "word": "8A",
+          "guess": "MUSEUM"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "ABU"
+        },
+        {
+          "word": "5D",
+          "guess": "WAGE"
+        },
+        {
+          "word": "4A",
+          "guess": "BACHELOR"
+        },
+        {
+          "word": "6A",
+          "guess": "BRANCH"
+        },
+        {
+          "word": "8A",
+          "guess": "MUSEUM"
+        },
+        {
+          "word": "3D",
+          "guess": "WRIGHT"
+        },
+        {
+          "word": "2D",
+          "guess": "NEWCASTLE"
+        },
+        {
+          "word": "7A",
+          "guess": "GROWTH"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

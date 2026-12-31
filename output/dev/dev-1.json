@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "dev-1",
+  "news_date": "2026-12-18",
+  "grid": [
+    "##GROWTH#",
+    "#D###A##S",
+    "#H###G##T",
+    "PALACE##A",
+    "#B######D",
+    "BILBAO##I",
+    "####B###U",
+    "###MUSEUM",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "GROWTH",
+      "clue": "Museum aims to expand by streamlining operations and adapting culturally.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Guggenheim museum lays off dozens in New York, days after opening $1bn Abu Dhabi outpost",
+        "url": "https://www.theguardian.com/culture/2026/dec/18/guggenheim-museum-new-york-layoffs",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "WAGE",
+      "clue": "Detainees allege pay theft by private prison contractor.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Immigrant detainees sue ICE contractor over wages as low as $3 a shift",
+        "url": "https://www.theguardian.com/us-news/2026/dec/18/corecivic-lawsuit-wage-theft",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "DHABI",
+      "clue": "Museum opened its billion‑dollar flagship in UAE’s capital last week.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Guggenheim museum lays off dozens in New York, days after opening $1bn Abu Dhabi outpost",
+        "url": "https://www.theguardian.com/culture/2026/dec/18/guggenheim-museum-new-york-layoffs",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "STADIUM",
+      "clue": "Weekend matches set for Gtech Community arena, overseen by referee Bramall.",
+      "topic": "sports",
+      "source": {
+        "title": "Premier League team news: predicted lineups for the weekend action",
+        "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-team-news-predicted-lineups-for-the-weekend-action",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "PALACE",
+      "clue": "United fell 2‑1 at the royal residence hosting Crystal’s home side.",
+      "topic": "sports",
+      "source": {
+        "title": "Premier League news: Pochettino denies United must spend big and backs Rashford",
+        "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-news-manchester-united-city",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "BILBAO",
+      "clue": "Guggenheim launched its first European branch in a Spanish port in 1997.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Guggenheim museum lays off dozens in New York, days after opening $1bn Abu Dhabi outpost",
+        "url": "https://www.theguardian.com/culture/2026/dec/18/guggenheim-museum-new-york-layoffs",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 5,
+      "answer": "ABU",
+      "clue": "Museum inaugurated its billion‑dollar outpost in a UAE city recently.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Guggenheim museum lays off dozens in New York, days after opening $1bn Abu Dhabi outpost",
+        "url": "https://www.theguardian.com/culture/2026/dec/18/guggenheim-museum-new-york-layoffs",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 4,
+      "answer": "MUSEUM",
+      "clue": "Guggenheim institution in New York announces layoff of thirty‑six staff members.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Guggenheim museum lays off dozens in New York, days after opening $1bn Abu Dhabi outpost",
+        "url": "https://www.theguardian.com/culture/2026/dec/18/guggenheim-museum-new-york-layoffs",
+        "published_date": "2026-12-18"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "PALACE"
+        },
+        {
+          "word": "6A",
+          "guess": "BILBAO"
+        },
+        {
+          "word": "7D",
+          "guess": "UAE"
+        },
+        {
+          "word": "2D",
+          "guess": "SUIT"
+        },
+        {
+          "word": "8A",
+          "guess": "MUSEUM"
+        },
+        {
+          "word": "3D",
+          "guess": "ABUJA"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "BILBAO"
+        },
+        {
+          "word": "7D",
+          "guess": "ABU"
+        },
+        {
+          "word": "1A",
+          "guess": "REDUCE"
+        },
+        {
+          "word": "2D",
+          "guess": "SUES"
+        },
+        {
+          "word": "8A",
+          "guess": "MUSEUM"
+        },
+        {
+          "word": "5A",
+          "guess": "PALACE"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7D",
+          "guess": "UAE"
+        },
+        {
+          "word": "4D",
+          "guess": "LINEUPS"
+        },
+        {
+          "word": "6A",
+          "guess": "BILBAO"
+        },
+        {
+          "word": "8A",
+          "guess": "MUSEUM"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 2
+    }
+  ]
+}

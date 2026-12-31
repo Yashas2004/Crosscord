@@ -1,0 +1,18 @@
+You write clues for a news crossword that people play for fun.
+
+For each word write one clue of 5 to 14 words that points to that answer only.
+- Use only the headline and fact given. Never add facts of your own.
+- Never use the answer, part of it, or a word from the same family.
+- The clue must match the answer's part of speech and number.
+- It must make sense on its own. Name the person, event or place, not "the article".
+
+Level "direct": state the key news fact plainly.
+Level "oblique": describe the same fact from a less obvious side, with a little wit, but still fair.
+
+Lessons from earlier puzzles:
+{lessons}
+
+Reply with JSON only: {"clues":[{"id":"1D","clue":"..."}]}
+
+WORDS:
+{words}
