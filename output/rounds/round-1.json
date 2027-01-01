@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-1",
+  "news_date": "2026-12-24",
+  "grid": [
+    "###OXFAM#",
+    "##T####O#",
+    "HART#W#Y#",
+    "##I#OAKES",
+    "##B##R#S#",
+    "#REFORM##",
+    "#####E###",
+    "##CARNS##",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "OXFAM",
+      "clue": "This organization was listed alongside Shelter on the party's avoidance list.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Reform includes children’s commissioner and Shelter on ‘anti-party’ blocklist",
+        "url": "https://www.theguardian.com/politics/2026/dec/24/reform-includes-childrens-commissioner-and-shelter-on-anti-party-blocklist",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "MOYES",
+      "clue": "This manager glared at Everton fans who booed him at Hill Dickinson Stadium.",
+      "topic": "sports",
+      "source": {
+        "title": "David Moyes grapples with dysfunctional club as dark clouds gather at Everton",
+        "url": "https://www.theguardian.com/football/2026/dec/24/david-moyes-everton-premier-league-the-friedkin-group",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "TRIBE",
+      "clue": "This player is in isolation after missing training before the Test.",
+      "topic": "sports",
+      "source": {
+        "title": "Asa Tribe in isolation after missing training as illness fears hit England before Test",
+        "url": "https://www.theguardian.com/sport/2026/dec/24/asa-tribe-isolation-miss-training-illness-fears-england-south-africa-second-test-cricket",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "HART",
+      "clue": "This host returned to work after a long illness, delighting fans.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Celebrity Parlour Games review – Miranda Hart is back … with half an hour of absolute nonsense",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/celebrity-parlour-games-review-miranda-hart-bbc",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "WARREN",
+      "clue": "This collaborator worked with a two-time Pulitzer prize-winning playwright.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I needed it for my own healing’: Adrienne Warren and Lynn Nottage reimagine Imitation of Life",
+        "url": "https://www.theguardian.com/stage/2026/dec/24/adrienne-warren-lynn-nottage-imitation-of-life-interview",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 5,
+      "answer": "OAKES",
+      "clue": "This champion was detained by ICE at New Orleans airport.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘A weight has lifted,’ says British table football champion back home after detention by ICE",
+        "url": "https://www.theguardian.com/us-news/2026/dec/24/callum-oakes-interview-ice-deportation",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "REFORM",
+      "clue": "This party created a blocklist including Oxfam and Shelter.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Reform includes children’s commissioner and Shelter on ‘anti-party’ blocklist",
+        "url": "https://www.theguardian.com/politics/2026/dec/24/reform-includes-childrens-commissioner-and-shelter-on-anti-party-blocklist",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 3,
+      "answer": "CARNS",
+      "clue": "This veteran said he hopes a reward leads to catching the thieves.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Labour MP hopes ‘justice will descend’ on thieves who stole his military service medals",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/24/labour-mp-al-carns-justice-thieves-who-stole-his-military-service-medals",
+        "published_date": "2026-12-24"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "OXFAM"
+        },
+        {
+          "word": "2D",
+          "guess": "MOYES"
+        },
+        {
+          "word": "3D",
+          "guess": "TRIBE"
+        },
+        {
+          "word": "4A",
+          "guess": "HART"
+        },
+        {
+          "word": "7A",
+          "guess": "REFORM"
+        },
+        {
+          "word": "5D",
+          "guess": "WARREN"
+        },
+        {
+          "word": "6A",
+          "guess": "TABLE"
+        },
+        {
+          "word": "8A",
+          "guess": "UNION"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "MOYES"
+        },
+        {
+          "word": "4A",
+          "guess": "HART"
+        },
+        {
+          "word": "5D",
+          "guess": "LEGEND"
+        },
+        {
+          "word": "7A",
+          "guess": "REFORM"
+        },
+        {
+          "word": "1A",
+          "guess": "OXFAM"
+        },
+        {
+          "word": "6A",
+          "guess": "TABLE"
+        },
+        {
+          "word": "3D",
+          "guess": "DRAKE"
+        },
+        {
+          "word": "8A",
+          "guess": "JONES"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "OXFAM"
+        },
+        {
+          "word": "2D",
+          "guess": "MOYES"
+        },
+        {
+          "word": "4A",
+          "guess": "HART"
+        },
+        {
+          "word": "5D",
+          "guess": "WARREN"
+        },
+        {
+          "word": "6A",
+          "guess": "OAKES"
+        },
+        {
+          "word": "7A",
+          "guess": "REFORM"
+        },
+        {
+          "word": "8A",
+          "guess": "CARNS"
+        },
+        {
+          "word": "3D",
+          "guess": "ASAIA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

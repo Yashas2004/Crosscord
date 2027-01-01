@@ -1,0 +1,299 @@
+[
+  {
+    "round": "round-1",
+    "news_date": "2026-12-24",
+    "policy_used": 0,
+    "policy_after": 1,
+    "words_solved": {
+      "sports_fan": 6,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 7
+    },
+    "in_band": 1,
+    "mean_distance": 0.667,
+    "table_changes": {
+      "full|headline|direct": {
+        "rate_before": 0.5,
+        "rate_after": 0.83,
+        "solved": 4,
+        "tried": 4
+      },
+      "full|headline|oblique": {
+        "rate_before": 0.5,
+        "rate_after": 0.33,
+        "solved": 0,
+        "tried": 1
+      },
+      "full|body|direct": {
+        "rate_before": 0.5,
+        "rate_after": 0.67,
+        "solved": 1,
+        "tried": 1
+      },
+      "full|body|oblique": {
+        "rate_before": 0.5,
+        "rate_after": 0.75,
+        "solved": 2,
+        "tried": 2
+      },
+      "headlines|headline|direct": {
+        "rate_before": 0.5,
+        "rate_after": 0.7,
+        "solved": 6,
+        "tried": 8
+      },
+      "headlines|headline|oblique": {
+        "rate_before": 0.5,
+        "rate_after": 0.75,
+        "solved": 2,
+        "tried": 2
+      },
+      "headlines|body|direct": {
+        "rate_before": 0.5,
+        "rate_after": 0.25,
+        "solved": 0,
+        "tried": 2
+      },
+      "headlines|body|oblique": {
+        "rate_before": 0.5,
+        "rate_after": 0.5,
+        "solved": 2,
+        "tried": 4
+      }
+    },
+    "lessons_added": [
+      "Include a unique, news‑specific detail (e.g., exact date or venue) that only the correct answer shares.",
+      "Avoid generic surnames or titles that could apply to multiple people; pick a fact that distinguishes the answer.",
+      "When naming a person or place in a direct clue, add a qualifier that ties them uniquely to the answer.",
+      "Use a specific role or action from the story rather than a broad category to reduce ambiguity.",
+      "If a clue led to multiple plausible guesses, rephrase to eliminate the alternative by referencing a detail only the answer possesses."
+    ],
+    "lessons_removed": []
+  },
+  {
+    "round": "round-2",
+    "news_date": "2026-12-25",
+    "policy_used": 1,
+    "policy_after": 2,
+    "words_solved": {
+      "sports_fan": 8,
+      "entertainment_fan": 8,
+      "current_affairs_fan": 8
+    },
+    "in_band": 0,
+    "mean_distance": 2.0,
+    "table_changes": {
+      "full|headline|direct": {
+        "rate_before": 0.83,
+        "rate_after": 0.9,
+        "solved": 8,
+        "tried": 8
+      },
+      "full|headline|oblique": {
+        "rate_before": 0.33,
+        "rate_after": 0.71,
+        "solved": 4,
+        "tried": 5
+      },
+      "headlines|headline|direct": {
+        "rate_before": 0.7,
+        "rate_after": 0.83,
+        "solved": 14,
+        "tried": 16
+      },
+      "headlines|headline|oblique": {
+        "rate_before": 0.75,
+        "rate_after": 0.92,
+        "solved": 10,
+        "tried": 10
+      }
+    },
+    "lessons_added": [
+      "Add an exact numeric or measurable fact (percentage, score, time) that only the answer can match."
+    ],
+    "lessons_removed": [
+      "Avoid generic surnames or titles that could apply to multiple people; pick a fact that distinguishes the answer."
+    ]
+  },
+  {
+    "round": "round-3",
+    "news_date": "2026-12-26",
+    "policy_used": 2,
+    "policy_after": 3,
+    "words_solved": {
+      "sports_fan": 6,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 3
+    },
+    "in_band": 1,
+    "mean_distance": 1.0,
+    "table_changes": {
+      "full|headline|direct": {
+        "rate_before": 0.9,
+        "rate_after": 0.92,
+        "solved": 10,
+        "tried": 10
+      },
+      "full|headline|oblique": {
+        "rate_before": 0.71,
+        "rate_after": 0.78,
+        "solved": 6,
+        "tried": 7
+      },
+      "full|body|direct": {
+        "rate_before": 0.67,
+        "rate_after": 0.6,
+        "solved": 2,
+        "tried": 3
+      },
+      "full|body|oblique": {
+        "rate_before": 0.75,
+        "rate_after": 0.83,
+        "solved": 4,
+        "tried": 4
+      },
+      "headlines|headline|direct": {
+        "rate_before": 0.83,
+        "rate_after": 0.77,
+        "solved": 16,
+        "tried": 20
+      },
+      "headlines|headline|oblique": {
+        "rate_before": 0.92,
+        "rate_after": 0.94,
+        "solved": 14,
+        "tried": 14
+      },
+      "headlines|body|direct": {
+        "rate_before": 0.25,
+        "rate_after": 0.12,
+        "solved": 0,
+        "tried": 6
+      },
+      "headlines|body|oblique": {
+        "rate_before": 0.5,
+        "rate_after": 0.3,
+        "solved": 2,
+        "tried": 8
+      }
+    },
+    "lessons_added": [
+      "Include a unique, news‑specific detail that only the answer possesses.",
+      "When naming a person or place, add a qualifier that ties them uniquely to the answer.",
+      "Use a specific role or action from the story rather than a broad category.",
+      "If a clue yields multiple plausible guesses, reference a detail only the answer has to eliminate alternatives."
+    ],
+    "lessons_removed": [
+      "Include a unique, news‑specific detail (e.g., exact date or venue) that only the correct answer shares.",
+      "When naming a person or place in a direct clue, add a qualifier that ties them uniquely to the answer.",
+      "Use a specific role or action from the story rather than a broad category to reduce ambiguity.",
+      "If a clue led to multiple plausible guesses, rephrase to eliminate the alternative by referencing a detail only the answer possesses.",
+      "Add an exact numeric or measurable fact (percentage, score, time) that only the answer can match."
+    ]
+  },
+  {
+    "round": "round-4",
+    "news_date": "2026-12-27",
+    "policy_used": 3,
+    "policy_after": 4,
+    "words_solved": {
+      "sports_fan": 5,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 5
+    },
+    "in_band": 3,
+    "mean_distance": 0.0,
+    "table_changes": {
+      "full|headline|oblique": {
+        "rate_before": 0.78,
+        "rate_after": 0.83,
+        "solved": 9,
+        "tried": 10
+      },
+      "full|body|oblique": {
+        "rate_before": 0.83,
+        "rate_after": 0.82,
+        "solved": 8,
+        "tried": 9
+      },
+      "headlines|headline|oblique": {
+        "rate_before": 0.94,
+        "rate_after": 0.95,
+        "solved": 20,
+        "tried": 20
+      },
+      "headlines|body|oblique": {
+        "rate_before": 0.3,
+        "rate_after": 0.25,
+        "solved": 4,
+        "tried": 18
+      }
+    },
+    "lessons_added": [
+      "State a concrete result or event (e.g., scored, injured) to make the clue decisive."
+    ],
+    "lessons_removed": [
+      "When naming a person or place, add a qualifier that ties them uniquely to the answer.",
+      "If a clue yields multiple plausible guesses, reference a detail only the answer has to eliminate alternatives."
+    ]
+  },
+  {
+    "round": "round-5",
+    "news_date": "2026-12-28",
+    "policy_used": 4,
+    "policy_after": 5,
+    "words_solved": {
+      "sports_fan": 8,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 6
+    },
+    "in_band": 2,
+    "mean_distance": 0.667,
+    "table_changes": {
+      "full|headline|direct": {
+        "rate_before": 0.92,
+        "rate_after": 0.92,
+        "solved": 11,
+        "tried": 11
+      },
+      "full|headline|oblique": {
+        "rate_before": 0.83,
+        "rate_after": 0.88,
+        "solved": 13,
+        "tried": 14
+      },
+      "full|body|direct": {
+        "rate_before": 0.6,
+        "rate_after": 0.75,
+        "solved": 5,
+        "tried": 6
+      },
+      "headlines|headline|direct": {
+        "rate_before": 0.77,
+        "rate_after": 0.79,
+        "solved": 18,
+        "tried": 22
+      },
+      "headlines|headline|oblique": {
+        "rate_before": 0.95,
+        "rate_after": 0.97,
+        "solved": 28,
+        "tried": 28
+      },
+      "headlines|body|direct": {
+        "rate_before": 0.12,
+        "rate_after": 0.21,
+        "solved": 2,
+        "tried": 12
+      }
+    },
+    "lessons_added": [
+      "State a concrete result or event (e.g., promised, considered, negotiating) to make the clue decisive.",
+      "Avoid clues that rely on a single quoted line or phrase that few readers recall.",
+      "When using direct clues, name a person or place that is a central focus of the article."
+    ],
+    "lessons_removed": [
+      "State a concrete result or event (e.g., scored, injured) to make the clue decisive."
+    ]
+  }
+]

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-4",
+  "news_date": "2026-12-27",
+  "grid": [
+    "#########",
+    "##D#E####",
+    "#PEDRO#M#",
+    "R#W#A##A#",
+    "A#H##P#R#",
+    "B#U#MACK#",
+    "A#R##R#R#",
+    "DISASI#A#",
+    "A#T##S#M#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "DEWHURST",
+      "clue": "This weather forecaster said New Year's Eve could bring wintry showers.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Cold end to 2026 expected in UK with snow possible in some areas",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/27/cold-end-2026-expected-uk-weather-snow-possible",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "ERA",
+      "clue": "This organization helped calculate the predicted rise in UK record sales.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Vinyl revival: UK record sales on track to have risen by up to 10% this year",
+        "url": "https://www.theguardian.com/music/2026/dec/27/vinyl-revival-uk-record-sales-cds-music-format",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "PEDRO",
+      "clue": "This player scored a hat-trick for his team before suffering a knee injury.",
+      "topic": "sports",
+      "source": {
+        "title": "João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry",
+        "url": "https://www.theguardian.com/football/2026/dec/27/coventry-chelsea-premier-league-match-report",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "MARKRAM",
+      "clue": "This player's bat accidentally hit a supporter in the stand.",
+      "topic": "sports",
+      "source": {
+        "title": "South Africa apologise after Aiden Markram’s bat hits fan in ‘freakish accident’",
+        "url": "https://www.theguardian.com/sport/2026/dec/27/south-africa-apologise-aiden-markram-bat-hits-england-fan-second-test-day-two-cricket",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "RABADA",
+      "clue": "This player was in the dressing room when his teammate returned upset.",
+      "topic": "sports",
+      "source": {
+        "title": "South Africa apologise after Aiden Markram’s bat hits fan in ‘freakish accident’",
+        "url": "https://www.theguardian.com/sport/2026/dec/27/south-africa-apologise-aiden-markram-bat-hits-england-fan-second-test-day-two-cricket",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 6,
+      "answer": "PARIS",
+      "clue": "This city is the setting for the opening scene of the reviewed film.",
+      "topic": "entertainment",
+      "source": {
+        "title": "A Tale of Two Cities review – there are no best of times in this dire Dickens adaptation",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/27/a-tale-of-two-cities-review-bbc-kit-harrington-dickens-adaptation",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 5,
+      "answer": "MACK",
+      "clue": "This actress plays the spirited heart of the Dickens adaptation.",
+      "topic": "entertainment",
+      "source": {
+        "title": "TV tonight: Mirren Mack and Kit Harington star in a fiery, thrilling Dickens adaptation",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/27/tv-tonight-mirren-mack-and-kit-harington-star-in-a-fiery-thrilling-dickens-adaptation",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "DISASI",
+      "clue": "This player scored a late goal to save his team from defeat.",
+      "topic": "sports",
+      "source": {
+        "title": "Disasi rescues point for Crystal Palace against Arsenal after Havertz’s controversial opener",
+        "url": "https://www.theguardian.com/football/2026/dec/27/crystal-palace-arsenal-premier-league-match-report",
+        "published_date": "2026-12-27"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "PEDRO"
+        },
+        {
+          "word": "4D",
+          "guess": "MARKRAM"
+        },
+        {
+          "word": "5D",
+          "guess": "RABADA"
+        },
+        {
+          "word": "7A",
+          "guess": "MACK"
+        },
+        {
+          "word": "8A",
+          "guess": "DISASI"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "BPI"
+        },
+        {
+          "word": "3A",
+          "guess": "PEDRO"
+        },
+        {
+          "word": "4D",
+          "guess": "MARKRAM"
+        },
+        {
+          "word": "6D",
+          "guess": "PARIS"
+        },
+        {
+          "word": "7A",
+          "guess": "MACK"
+        },
+        {
+          "word": "8A",
+          "guess": "DISASI"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "DEWHURST"
+        },
+        {
+          "word": "3A",
+          "guess": "PEDRO"
+        },
+        {
+          "word": "4D",
+          "guess": "MARKRAM"
+        },
+        {
+          "word": "8A",
+          "guess": "DISASI"
+        },
+        {
+          "word": "7A",
+          "guess": "MACK"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

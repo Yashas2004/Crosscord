@@ -1,0 +1,79 @@
+{
+  "version": 5,
+  "cells": {
+    "full|headline|direct": {
+      "solved": 11,
+      "tried": 11
+    },
+    "full|headline|oblique": {
+      "solved": 13,
+      "tried": 14
+    },
+    "full|body|direct": {
+      "solved": 5,
+      "tried": 6
+    },
+    "full|body|oblique": {
+      "solved": 8,
+      "tried": 9
+    },
+    "headlines|headline|direct": {
+      "solved": 18,
+      "tried": 22
+    },
+    "headlines|headline|oblique": {
+      "solved": 28,
+      "tried": 28
+    },
+    "headlines|body|direct": {
+      "solved": 2,
+      "tried": 12
+    },
+    "headlines|body|oblique": {
+      "solved": 4,
+      "tried": 18
+    }
+  },
+  "lessons": [
+    {
+      "text": "Include a unique, news‑specific detail that only the answer possesses.",
+      "evidence": [
+        "round-5:1A",
+        "round-5:2D",
+        "round-5:3A",
+        "round-5:5D",
+        "round-5:6A"
+      ]
+    },
+    {
+      "text": "Use a specific role or action from the story rather than a broad category.",
+      "evidence": [
+        "round-5:1A",
+        "round-5:5D",
+        "round-5:6A"
+      ]
+    },
+    {
+      "text": "State a concrete result or event (e.g., promised, considered, negotiating) to make the clue decisive.",
+      "evidence": [
+        "round-5:1A",
+        "round-5:5D",
+        "round-5:6A"
+      ]
+    },
+    {
+      "text": "Avoid clues that rely on a single quoted line or phrase that few readers recall.",
+      "evidence": [
+        "round-5:4D",
+        "round-5:7A"
+      ]
+    },
+    {
+      "text": "When using direct clues, name a person or place that is a central focus of the article.",
+      "evidence": [
+        "round-5:2D",
+        "round-5:6D"
+      ]
+    }
+  ]
+}

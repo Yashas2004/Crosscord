@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "cells": {
+    "full|headline|direct": {
+      "solved": 4,
+      "tried": 4
+    },
+    "full|headline|oblique": {
+      "solved": 0,
+      "tried": 1
+    },
+    "full|body|direct": {
+      "solved": 1,
+      "tried": 1
+    },
+    "full|body|oblique": {
+      "solved": 2,
+      "tried": 2
+    },
+    "headlines|headline|direct": {
+      "solved": 6,
+      "tried": 8
+    },
+    "headlines|headline|oblique": {
+      "solved": 2,
+      "tried": 2
+    },
+    "headlines|body|direct": {
+      "solved": 0,
+      "tried": 2
+    },
+    "headlines|body|oblique": {
+      "solved": 2,
+      "tried": 4
+    }
+  },
+  "lessons": [
+    {
+      "text": "Include a unique, news‑specific detail (e.g., exact date or venue) that only the correct answer shares.",
+      "evidence": [
+        "round-1:3D",
+        "round-1:6A"
+      ]
+    },
+    {
+      "text": "Avoid generic surnames or titles that could apply to multiple people; pick a fact that distinguishes the answer.",
+      "evidence": [
+        "round-1:8A",
+        "round-1:3D"
+      ]
+    },
+    {
+      "text": "When naming a person or place in a direct clue, add a qualifier that ties them uniquely to the answer.",
+      "evidence": [
+        "round-1:2D",
+        "round-1:4A"
+      ]
+    },
+    {
+      "text": "Use a specific role or action from the story rather than a broad category to reduce ambiguity.",
+      "evidence": [
+        "round-1:5D",
+        "round-1:7A"
+      ]
+    },
+    {
+      "text": "If a clue led to multiple plausible guesses, rephrase to eliminate the alternative by referencing a detail only the answer possesses.",
+      "evidence": [
+        "round-1:6A",
+        "round-1:8A"
+      ]
+    }
+  ]
+}

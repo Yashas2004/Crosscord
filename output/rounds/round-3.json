@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-3",
+  "news_date": "2026-12-26",
+  "grid": [
+    "#########",
+    "M#SIMONS#",
+    "I##R####S",
+    "T#MARESCA",
+    "C##O##U#D",
+    "HULL##C#I",
+    "E##A##H#K",
+    "L#####E#I",
+    "LEWIS#T##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "MITCHELL",
+      "clue": "This actor plays the puzzle-book author who solves crimes with Anna Maxwell Martin.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ludwig Christmas special review – not even David Suchet can save this weak, will-this-do festive aside",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/ludwig-christmas-special-review-not-even-david-suchet-can-save-it",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "SIMONS",
+      "clue": "This England staff member said the captain's scan was not too serious.",
+      "topic": "sports",
+      "source": {
+        "title": "Ground staff remove boundary stakes after injury to England captain Joe Root",
+        "url": "https://www.theguardian.com/sport/2026/dec/26/ground-staff-remove-boundary-stakes-injury-england-captain-joe-root-south-africa-cricket-second-test",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "IRAOLA",
+      "clue": "This coach was unusually exercised by the controversial goal at the MKM Stadium.",
+      "topic": "sports",
+      "source": {
+        "title": "Liverpool’s Iraola left fuming as Egan earns Hull point with controversial goal",
+        "url": "https://www.theguardian.com/football/2026/dec/26/hull-liverpool-premier-league-match-report",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "SADIKI",
+      "clue": "This player scored for Sunderland to extend Everton's winless streak to seven.",
+      "topic": "sports",
+      "source": {
+        "title": "Everton fans pile misery on Moyes as Sadiki ensures Sunderland win",
+        "url": "https://www.theguardian.com/football/2026/dec/26/everton-sunderland-premier-league-match-report",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "MARESCA",
+      "clue": "This boss said his team must stop conceding silly goals after the loss.",
+      "topic": "sports",
+      "source": {
+        "title": "Doku earns Manchester City win at Newcastle after another Donnarumma howler",
+        "url": "https://www.theguardian.com/football/2026/dec/26/newcastle-manchester-city-premier-league-match-report",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "SUCHET",
+      "clue": "This actor appears in the festive episode airing on the main BBC channel.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Boxing Day TV: David Suchet stars in the fun Ludwig Christmas special",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/boxing-day-tv-david-suchet-stars-in-the-fun-ludwig-christmas-special",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "HULL",
+      "clue": "This club was the last team to stop Arsenal keeping a clean sheet.",
+      "topic": "sports",
+      "source": {
+        "title": "Mikel Arteta aims to entertain but Arsenal need ‘total control’ in defence",
+        "url": "https://www.theguardian.com/football/2026/dec/26/mikel-arteta-crystal-palace-arsenal-premier-league",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "LEWIS",
+      "clue": "This woman lived off the grid in a camper van with her partner Jeremiah Tautges.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "The Black people preparing for the end of the world",
+        "url": "https://www.theguardian.com/us-news/2026/dec/26/black-preppers",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "SIMONS"
+        },
+        {
+          "word": "3D",
+          "guess": "IRAOLA"
+        },
+        {
+          "word": "4D",
+          "guess": "SADIKI"
+        },
+        {
+          "word": "5A",
+          "guess": "MARESCA"
+        },
+        {
+          "word": "6D",
+          "guess": "SUCHET"
+        },
+        {
+          "word": "7A",
+          "guess": "HULL"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "IRAOLA"
+        },
+        {
+          "word": "4D",
+          "guess": "SADIKI"
+        },
+        {
+          "word": "6D",
+          "guess": "SUCHET"
+        },
+        {
+          "word": "1D",
+          "guess": "MITCHELL"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "SADIKI"
+        },
+        {
+          "word": "6D",
+          "guess": "SUCHET"
+        },
+        {
+          "word": "3D",
+          "guess": "IRAOLA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ]
+}

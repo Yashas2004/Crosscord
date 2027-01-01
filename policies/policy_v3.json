@@ -1,0 +1,65 @@
+{
+  "version": 3,
+  "cells": {
+    "full|headline|direct": {
+      "solved": 10,
+      "tried": 10
+    },
+    "full|headline|oblique": {
+      "solved": 6,
+      "tried": 7
+    },
+    "full|body|direct": {
+      "solved": 2,
+      "tried": 3
+    },
+    "full|body|oblique": {
+      "solved": 4,
+      "tried": 4
+    },
+    "headlines|headline|direct": {
+      "solved": 16,
+      "tried": 20
+    },
+    "headlines|headline|oblique": {
+      "solved": 14,
+      "tried": 14
+    },
+    "headlines|body|direct": {
+      "solved": 0,
+      "tried": 6
+    },
+    "headlines|body|oblique": {
+      "solved": 2,
+      "tried": 8
+    }
+  },
+  "lessons": [
+    {
+      "text": "Include a unique, news‑specific detail that only the answer possesses.",
+      "evidence": [
+        "round-3:1D",
+        "round-3:7A",
+        "round-3:8A"
+      ]
+    },
+    {
+      "text": "When naming a person or place, add a qualifier that ties them uniquely to the answer.",
+      "evidence": [
+        "round-3:2A"
+      ]
+    },
+    {
+      "text": "Use a specific role or action from the story rather than a broad category.",
+      "evidence": [
+        "round-3:5A"
+      ]
+    },
+    {
+      "text": "If a clue yields multiple plausible guesses, reference a detail only the answer has to eliminate alternatives.",
+      "evidence": [
+        "round-3:8A"
+      ]
+    }
+  ]
+}

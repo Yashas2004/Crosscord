@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-29",
+  "grid": [
+    "##DOWMAN#",
+    "##A#####M",
+    "##V#####C",
+    "##IFANS#A",
+    "##S#R###V",
+    "####TENEO",
+    "PRICE###Y",
+    "####T####",
+    "KAYLANE##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "DOWMAN",
+      "clue": "This teenager's chances of a significant role were boosted by Arteta's comments.",
+      "topic": "sports",
+      "source": {
+        "title": "Premier League news: Arteta hints at playing Dowman more, Pochettino avoids the table",
+        "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "DAVIS",
+      "clue": "This ten-time All-Star was traded from the Wizards to the Warriors for Green.",
+      "topic": "sports",
+      "source": {
+        "title": "Warriors reportedly agree to trade Draymond Green to Wizards for Anthony Davis in blockbuster deal",
+        "url": "https://www.theguardian.com/sport/2026/dec/29/warriors-reportedly-agree-to-trade-draymond-green-to-wizards-for-anthony-davis-in-blockbuster-deal",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "MCAVOY",
+      "clue": "This character is played by Jeff Daniels in the fictional Atlantis Cable News.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Aaron Sorkin’s The Newsroom was deeply romantic about journalism – and would be ‘impossible to do now’",
+        "url": "https://www.theguardian.com/culture/2026/dec/30/aaron-sorkin-the-newsroom-hbo-journalism-series-review",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "IFANS",
+      "clue": "This actor plays Tony, who meets Laura Linney in a hospital waiting room.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Onwards and Sideways review – Rhys Ifans and Laura Linney have a real spark in this Parkinson’s romcom",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/29/onwards-and-sideways-review-rhys-ifans-laura-linney-parkinsons-romcom",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "ARTETA",
+      "clue": "This coach said the teenager would benefit from increased minutes in the squad.",
+      "topic": "sports",
+      "source": {
+        "title": "Premier League news: Arteta hints at playing Dowman more, Pochettino avoids the table",
+        "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 6,
+      "col": 5,
+      "answer": "TENEO",
+      "clue": "This restructuring firm was hired by Poundstretcher to find buyers.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Poundstretcher puts administrators on notice, with 3,000 jobs at risk",
+        "url": "https://www.theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "PRICE",
+      "clue": "This singer was the first Black performer to lead an opera on US television.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The spellbinding soprano who changed the world: Leontyne Price at 100",
+        "url": "https://www.theguardian.com/music/2026/dec/29/leontyne-price-at-100-the-spellbinding-soprano-who-changed-the-world",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "KAYLANE",
+      "clue": "This young player from Brazil made her debut at seventeen after progressing through a youth pathway.",
+      "topic": "sports",
+      "source": {
+        "title": "Moving the Goalposts",
+        "url": "https://www.theguardian.com/football/2026/dec/29/chukwu-yohannes-best-young-players-2027-womens-world-cup-football",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "DOWMAN"
+        },
+        {
+          "word": "1D",
+          "guess": "DAVIS"
+        },
+        {
+          "word": "4D",
+          "guess": "ARTETA"
+        },
+        {
+          "word": "6A",
+          "guess": "PRICE"
+        },
+        {
+          "word": "7A",
+          "guess": "KAYLANE"
+        },
+        {
+          "word": "3A",
+          "guess": "IFANS"
+        },
+        {
+          "word": "2D",
+          "guess": "WILLMC"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "DOWMAN"
+        },
+        {
+          "word": "1D",
+          "guess": "DAVIS"
+        },
+        {
+          "word": "3A",
+          "guess": "IFANS"
+        },
+        {
+          "word": "4D",
+          "guess": "ARTETA"
+        },
+        {
+          "word": "6A",
+          "guess": "PRICE"
+        },
+        {
+          "word": "2D",
+          "guess": "MCAVOY"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "DOWMAN"
+        },
+        {
+          "word": "1D",
+          "guess": "DAVIS"
+        },
+        {
+          "word": "3A",
+          "guess": "IFANS"
+        },
+        {
+          "word": "4D",
+          "guess": "ARTETA"
+        },
+        {
+          "word": "5A",
+          "guess": "TENEO"
+        },
+        {
+          "word": "6A",
+          "guess": "PRICE"
+        },
+        {
+          "word": "2D",
+          "guess": "WILLIE"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

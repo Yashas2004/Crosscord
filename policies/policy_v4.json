@@ -1,0 +1,63 @@
+{
+  "version": 4,
+  "cells": {
+    "full|headline|direct": {
+      "solved": 10,
+      "tried": 10
+    },
+    "full|headline|oblique": {
+      "solved": 9,
+      "tried": 10
+    },
+    "full|body|direct": {
+      "solved": 2,
+      "tried": 3
+    },
+    "full|body|oblique": {
+      "solved": 8,
+      "tried": 9
+    },
+    "headlines|headline|direct": {
+      "solved": 16,
+      "tried": 20
+    },
+    "headlines|headline|oblique": {
+      "solved": 20,
+      "tried": 20
+    },
+    "headlines|body|direct": {
+      "solved": 0,
+      "tried": 6
+    },
+    "headlines|body|oblique": {
+      "solved": 4,
+      "tried": 18
+    }
+  },
+  "lessons": [
+    {
+      "text": "Include a unique, news‑specific detail that only the answer possesses.",
+      "evidence": [
+        "round-4:3A",
+        "round-4:4D",
+        "round-4:5D",
+        "round-4:7A",
+        "round-4:8A"
+      ]
+    },
+    {
+      "text": "Use a specific role or action from the story rather than a broad category.",
+      "evidence": [
+        "round-4:3A",
+        "round-4:8A"
+      ]
+    },
+    {
+      "text": "State a concrete result or event (e.g., scored, injured) to make the clue decisive.",
+      "evidence": [
+        "round-4:3A",
+        "round-4:8A"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-30",
+  "grid": [
+    "####S#FRY",
+    "B###T#R##",
+    "A##BOLAND",
+    "R#C#C#N##",
+    "N#H#K#K#R",
+    "E#I#W###U",
+    "STEREOLAB",
+    "##S#L###I",
+    "##A#L###O"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "STOCKWELL",
+      "clue": "This expert said AI could be trained to post text to vulnerable account holders.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "AI agents could be tasked with running disinformation drives, experts warn",
+        "url": "https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 7,
+      "answer": "FRY",
+      "clue": "This mathematician admitted being traumatised by her Celebrity Traitors appearance.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Secret Genius of The Traitors review – so pointless even Hannah Fry asks ‘how has this ended up being my job?’",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/30/the-secret-genius-of-the-traitors-review-so-pointless-even-hannah-fry-asks-how-has-this-ended-up-being-my-job",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "FRANK",
+      "clue": "This coach saw his team's momentum vanish after a defeat by a resurgent opponent.",
+      "topic": "sports",
+      "source": {
+        "title": "Bournemouth end winless run to push Crystal Palace deeper into trouble",
+        "url": "https://www.theguardian.com/football/2026/dec/30/crystal-palace-bournemouth-premier-league-match-report",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "BARNES",
+      "clue": "This player scored twice early in the match against the home team.",
+      "topic": "sports",
+      "source": {
+        "title": "Gibbs-White inspires Forest fightback before Burn’s reckless red for Newcastle",
+        "url": "https://www.theguardian.com/football/2026/dec/30/newcastle-united-nottingham-forest-premier-league-match-report",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 4,
+      "answer": "BOLAND",
+      "clue": "This player from Australia discovered the gap between bat and pad.",
+      "topic": "sports",
+      "source": {
+        "title": "Cox-Smith job swap went wrong and Bedingham seized his chance: Test match takeaways",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/cox-smith-bedingham-test-match-takeaways-south-africa-england-cricket",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "CHIESA",
+      "clue": "This player restored the lead for the home side in a four-goal victory over a visiting team.",
+      "topic": "sports",
+      "source": {
+        "title": "Liverpool show no mercy with five-goal fightback as Mings red costs Aston Villa",
+        "url": "https://www.theguardian.com/football/2026/dec/30/aston-villa-liverpool-premier-league-match-report",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "RUBIO",
+      "clue": "This US official spoke with Cuban representatives after the airstrikes on Havana.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Trump signals ‘extremely good talks’ between Rubio and unnamed Cuban officials",
+        "url": "https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "STEREOLAB",
+      "clue": "This band released the Mars Audiac Quintet album mentioned in the review.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Cosmic rockin' around the Christmas tree",
+        "url": "https://www.theguardian.com/music/2026/dec/30/cosmic-rockin-around-the-christmas-tree",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "FRY"
+        },
+        {
+          "word": "2D",
+          "guess": "FRANK"
+        },
+        {
+          "word": "3D",
+          "guess": "BARNES"
+        },
+        {
+          "word": "4A",
+          "guess": "BOLAND"
+        },
+        {
+          "word": "5D",
+          "guess": "CHIESA"
+        },
+        {
+          "word": "6D",
+          "guess": "RUBIO"
+        },
+        {
+          "word": "7A",
+          "guess": "STEREOLAB"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "FRY"
+        },
+        {
+          "word": "7A",
+          "guess": "STEREOLAB"
+        },
+        {
+          "word": "6D",
+          "guess": "RUBIO"
+        },
+        {
+          "word": "4A",
+          "guess": "BEDING"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "STOCKWELL"
+        },
+        {
+          "word": "2A",
+          "guess": "FRY"
+        },
+        {
+          "word": "6D",
+          "guess": "RUBIO"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ]
+}

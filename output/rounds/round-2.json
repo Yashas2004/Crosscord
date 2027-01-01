@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-2",
+  "news_date": "2026-12-25",
+  "grid": [
+    "######I##",
+    "#BALDING#",
+    "#O####E#B",
+    "#W#IRAOLA",
+    "#I##A#S#R",
+    "LEO#M###T",
+    "####S###R",
+    "POTTER##A",
+    "####Y###M"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "INEOS",
+      "clue": "This company owns a 28.94% stake in Manchester United and runs its football.",
+      "topic": "sports",
+      "source": {
+        "title": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
+        "url": "https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "BALDING",
+      "clue": "This new steward of Desert Island Discs is leaving her long-running radio show.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Clare Balding will give a new lease of life to Desert Island Discs",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/clare-balding-will-give-a-new-lease-of-life-to-desert-island-discs",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "BOWIE",
+      "clue": "This British artist's song was performed by a large percussion section in Brazil.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Queen, Bowie and the Beatles: British invasion sweeps Brazil’s carnival groups",
+        "url": "https://www.theguardian.com/world/2026/dec/25/brazil-carnival-groups-british-invasion-queen-bowie-beatles-blocos",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "BARTRAM",
+      "clue": "This individual was lost in fog at a stadium on Christmas Day 1937.",
+      "topic": "sports",
+      "source": {
+        "title": "How Sam Bartram was lost in the Christmas Day fog at Stamford Bridge",
+        "url": "https://www.theguardian.com/football/2026/dec/25/sam-bartram-christmas-day-football-fog-charlton-chelsea",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 4,
+      "answer": "IRAOLA",
+      "clue": "This Liverpool manager says Szoboszlai still has a place in the midfield.",
+      "topic": "sports",
+      "source": {
+        "title": "‘No doubt’: Iraola insists Szoboszlai still has a place in Liverpool’s midfield",
+        "url": "https://www.theguardian.com/football/2026/dec/25/dominik-szoboszlai-liverpool-andoni-iraola-position-tactics-midfield",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "RAMSEY",
+      "clue": "This former Wales captain is the leading candidate to succeed Michael at Bristol City.",
+      "topic": "sports",
+      "source": {
+        "title": "Aaron Ramsey is Bristol City’s top target after impressive start to managerial career",
+        "url": "https://www.theguardian.com/football/2026/dec/25/aaron-ramsey-bristol-city-top-target-manager-oxford",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "LEO",
+      "clue": "This pope lamented the darkness of wars in his Christmas message.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
+        "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "POTTER",
+      "clue": "This character's new TV series is more faithful to the books.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Harry Potter and the Philosopher’s Stone review – the most magical TV imaginable",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/harry-potter-and-philosophers-stone-hbo-series-review",
+        "published_date": "2026-12-25"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "INEOS"
+        },
+        {
+          "word": "2A",
+          "guess": "BALDING"
+        },
+        {
+          "word": "3D",
+          "guess": "BARTRAM"
+        },
+        {
+          "word": "4A",
+          "guess": "IRAOLA"
+        },
+        {
+          "word": "5D",
+          "guess": "RAMSEY"
+        },
+        {
+          "word": "6A",
+          "guess": "LEO"
+        },
+        {
+          "word": "2D",
+          "guess": "BOWIE"
+        },
+        {
+          "word": "7A",
+          "guess": "POTTER"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "INEOS"
+        },
+        {
+          "word": "2A",
+          "guess": "BALDING"
+        },
+        {
+          "word": "3D",
+          "guess": "BARTRAM"
+        },
+        {
+          "word": "4A",
+          "guess": "IRAOLA"
+        },
+        {
+          "word": "5D",
+          "guess": "RAMSEY"
+        },
+        {
+          "word": "6A",
+          "guess": "LEO"
+        },
+        {
+          "word": "7A",
+          "guess": "POTTER"
+        },
+        {
+          "word": "2D",
+          "guess": "BOWIE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "INEOS"
+        },
+        {
+          "word": "2A",
+          "guess": "BALDING"
+        },
+        {
+          "word": "2D",
+          "guess": "BOWIE"
+        },
+        {
+          "word": "3D",
+          "guess": "BARTRAM"
+        },
+        {
+          "word": "4A",
+          "guess": "IRAOLA"
+        },
+        {
+          "word": "5D",
+          "guess": "RAMSEY"
+        },
+        {
+          "word": "6A",
+          "guess": "LEO"
+        },
+        {
+          "word": "7A",
+          "guess": "POTTER"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}
