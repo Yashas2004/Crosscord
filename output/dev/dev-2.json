@@ -2,84 +2,84 @@
   "puzzle_id": "dev-2",
   "news_date": "2026-12-18",
   "grid": [
-    "#A###N##W",
-    "#BACHELOR",
-    "#U###W##I",
-    "#####C##G",
-    "#W#BRANCH",
-    "#A###S##T",
-    "#GROWTH##",
-    "#E###L###",
-    "##MUSEUM#"
+    "#########",
+    "R###W#L##",
+    "A##BAKER#",
+    "S###N#B#M",
+    "HUANG#E#Y",
+    "F#####D#L",
+    "O##GIMENO",
+    "R#####V#D",
+    "D##JAPAN#"
   ],
   "words": [
     {
       "id": "1D",
       "direction": "down",
-      "row": 1,
-      "col": 2,
-      "answer": "ABU",
-      "clue": "City hosting the museum’s billion‑dollar new branch",
-      "topic": "entertainment",
+      "row": 2,
+      "col": 1,
+      "answer": "RASHFORD",
+      "clue": "This player was supported by the manager who denied needing £300m in January.",
+      "topic": "sports",
       "source": {
-        "title": "Guggenheim museum lays off dozens in New York, days after opening $1bn Abu Dhabi outpost",
-        "url": "https://www.theguardian.com/culture/2026/dec/18/guggenheim-museum-new-york-layoffs",
+        "title": "Premier League news: Pochettino denies United must spend big and backs Rashford",
+        "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-news-manchester-united-city",
         "published_date": "2026-12-18"
       }
     },
     {
       "id": "2D",
       "direction": "down",
-      "row": 1,
-      "col": 6,
-      "answer": "NEWCASTLE",
-      "clue": "Northern English club traveling to face London side at Gtech",
-      "topic": "sports",
+      "row": 2,
+      "col": 5,
+      "answer": "WANG",
+      "clue": "This performer's musicality seemed plugged directly into the mains, stunning the audience into silence.",
+      "topic": "entertainment",
       "source": {
-        "title": "Premier League team news: predicted lineups for the weekend action",
-        "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-team-news-predicted-lineups-for-the-weekend-action",
+        "title": "LSO/Gimeno/Wang review – Yuja Wang’s virtuosity seems plugged into the mains",
+        "url": "https://www.theguardian.com/music/2026/dec/18/yuja-wang-gustavo-gimeno-lso-barbican-review",
         "published_date": "2026-12-18"
       }
     },
     {
       "id": "3D",
       "direction": "down",
-      "row": 1,
-      "col": 9,
-      "answer": "WRIGHT",
-      "clue": "Architect behind the museum’s iconic spiraling structure",
+      "row": 2,
+      "col": 7,
+      "answer": "LEBEDEVA",
+      "clue": "This actress says she was thirsty for her life to change in the new movie.",
       "topic": "entertainment",
       "source": {
-        "title": "Guggenheim museum lays off dozens in New York, days after opening $1bn Abu Dhabi outpost",
-        "url": "https://www.theguardian.com/culture/2026/dec/18/guggenheim-museum-new-york-layoffs",
+        "title": "Minotaur star Iris Lebedeva: ‘I was thirsty for my life to change’",
+        "url": "https://www.theguardian.com/film/2026/dec/18/minotaur-star-iris-lebedeva-russian-ukraine",
         "published_date": "2026-12-18"
       }
     },
     {
       "id": "4A",
       "direction": "across",
-      "row": 2,
-      "col": 2,
-      "answer": "BACHELOR",
-      "clue": "Handsome TV matchmaker steering single hopefuls toward romance",
+      "row": 3,
+      "col": 4,
+      "answer": "BAKER",
+      "clue": "This 23-year-old dismissed the Proteas captain and their top wicketkeeper.",
       "topic": "sports",
       "source": {
-        "title": "You went to a game with your partner. Now your relationship is a reality TV show",
-        "url": "https://www.theguardian.com/sport/2026/dec/18/sports-tv-viral-couples-kiss-cam-fan-privacy",
+        "title": "South Africa admit they were ‘well and truly outplayed’ by Baker and England",
+        "url": "https://www.theguardian.com/sport/2026/dec/18/cricket-first-test-day-two-south-africa-admit-they-were-well-and-truly-outplayed-by-baker-and-england",
         "published_date": "2026-12-18"
       }
     },
     {
       "id": "5D",
       "direction": "down",
-      "row": 5,
-      "col": 2,
-      "answer": "WAGE",
-      "clue": "Pay amount contested by detained migrants in prison lawsuit",
-      "topic": "current_affairs",
+      "row": 4,
+      "col": 9,
+      "answer": "MYLOD",
+      "clue": "This director approached the actress to play the revered food critic in his 2022 film.",
+      "topic": "entertainment",
       "source": {
-        "title": "Immigrant detainees sue ICE contractor over wages as low as $3 a shift",
-        "url": "https://www.theguardian.com/us-news/2026/dec/18/corecivic-lawsuit-wage-theft",
+        "title": "‘I’ll have my head up a turkey, pretending I’m not on TV!’ Janet McTeer on magic, monsters and coping with Harry Potter nerves",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/18/janet-mcteer-harry-potter-tv-series-interview",
         "published_date": "2026-12-18"
       }
     },
@@ -87,13 +87,13 @@
       "id": "6A",
       "direction": "across",
       "row": 5,
-      "col": 4,
-      "answer": "BRANCH",
-      "clue": "State division of civil‑rights group defending immigrant detainees",
+      "col": 1,
+      "answer": "HUANG",
+      "clue": "This doctor spends twenty hours weekly training AI to interpret CT scans.",
       "topic": "current_affairs",
       "source": {
-        "title": "Immigrant detainees sue ICE contractor over wages as low as $3 a shift",
-        "url": "https://www.theguardian.com/us-news/2026/dec/18/corecivic-lawsuit-wage-theft",
+        "title": "Doctors fear AI could hurt patients, but they’re still training it",
+        "url": "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
         "published_date": "2026-12-18"
       }
     },
@@ -101,13 +101,13 @@
       "id": "7A",
       "direction": "across",
       "row": 7,
-      "col": 2,
-      "answer": "GROWTH",
-      "clue": "Goal to boost museum’s expansion amid shifting cultural scene",
+      "col": 4,
+      "answer": "GIMENO",
+      "clue": "This musician's coordination with the orchestra felt dangerously fragile during the abrasive Bartók concerto.",
       "topic": "entertainment",
       "source": {
-        "title": "Guggenheim museum lays off dozens in New York, days after opening $1bn Abu Dhabi outpost",
-        "url": "https://www.theguardian.com/culture/2026/dec/18/guggenheim-museum-new-york-layoffs",
+        "title": "LSO/Gimeno/Wang review – Yuja Wang’s virtuosity seems plugged into the mains",
+        "url": "https://www.theguardian.com/music/2026/dec/18/yuja-wang-gustavo-gimeno-lso-barbican-review",
         "published_date": "2026-12-18"
       }
     },
@@ -115,13 +115,13 @@
       "id": "8A",
       "direction": "across",
       "row": 9,
-      "col": 3,
-      "answer": "MUSEUM",
-      "clue": "New York art institution cutting thirty‑six jobs",
-      "topic": "entertainment",
+      "col": 4,
+      "answer": "JAPAN",
+      "clue": "This nation's government issued a plan telling citizens to endure unstable global conditions.",
+      "topic": "current_affairs",
       "source": {
-        "title": "Guggenheim museum lays off dozens in New York, days after opening $1bn Abu Dhabi outpost",
-        "url": "https://www.theguardian.com/culture/2026/dec/18/guggenheim-museum-new-york-layoffs",
+        "title": "Japan announces record defence spending as it tells citizens to prepare for conflict",
+        "url": "https://www.theguardian.com/world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict",
         "published_date": "2026-12-18"
       }
     }
@@ -132,117 +132,117 @@
       "attempts": [
         {
           "word": "1D",
-          "guess": "ABU"
+          "guess": "RASHFORD"
         },
         {
           "word": "2D",
-          "guess": "NEWCASTLE"
+          "guess": "WANG"
         },
         {
           "word": "3D",
-          "guess": "WRIGHT"
-        },
-        {
-          "word": "5D",
-          "guess": "WAGE"
-        },
-        {
-          "word": "8A",
-          "guess": "MUSEUM"
-        },
-        {
-          "word": "7A",
-          "guess": "BUDGET"
-        },
-        {
-          "word": "6A",
-          "guess": "BRANCH"
+          "guess": "LEBEDEVA"
         },
         {
           "word": "4A",
+          "guess": "BAKER"
+        },
+        {
+          "word": "8A",
+          "guess": "JAPAN"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
           "guess": ""
         }
       ],
-      "gave_up": false,
-      "words_solved": 6
+      "gave_up": true,
+      "words_solved": 5
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
           "word": "1D",
-          "guess": "ABU"
-        },
-        {
-          "word": "3D",
-          "guess": "WRIGHT"
-        },
-        {
-          "word": "7A",
-          "guess": "GROWTH"
-        },
-        {
-          "word": "4A",
-          "guess": "BACHELOR"
-        },
-        {
-          "word": "5D",
-          "guess": "WAGE"
-        },
-        {
-          "word": "8A",
-          "guess": "MUSEUM"
+          "guess": "RASHFORD"
         },
         {
           "word": "2D",
-          "guess": ""
+          "guess": "YUJA"
+        },
+        {
+          "word": "3D",
+          "guess": "LEBEDEVA"
+        },
+        {
+          "word": "4A",
+          "guess": "BAKER"
+        },
+        {
+          "word": "5D",
+          "guess": "MYLOD"
+        },
+        {
+          "word": "8A",
+          "guess": "JAPAN"
         },
         {
           "word": "6A",
           "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 5
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
           "word": "1D",
-          "guess": "ABU"
-        },
-        {
-          "word": "5D",
-          "guess": "WAGE"
-        },
-        {
-          "word": "4A",
-          "guess": "BACHELOR"
-        },
-        {
-          "word": "6A",
-          "guess": "BRANCH"
-        },
-        {
-          "word": "8A",
-          "guess": "MUSEUM"
-        },
-        {
-          "word": "3D",
-          "guess": "WRIGHT"
+          "guess": "RASHFORD"
         },
         {
           "word": "2D",
-          "guess": "NEWCASTLE"
+          "guess": "WANG"
+        },
+        {
+          "word": "3D",
+          "guess": "LEBEDEVA"
+        },
+        {
+          "word": "4A",
+          "guess": "BAKER"
+        },
+        {
+          "word": "6A",
+          "guess": "HUANG"
+        },
+        {
+          "word": "8A",
+          "guess": "JAPAN"
         },
         {
           "word": "7A",
-          "guess": "GROWTH"
+          "guess": "GIMENO"
+        },
+        {
+          "word": "5D",
+          "guess": "HITCH"
         }
       ],
       "gave_up": false,
-      "words_solved": 8
+      "words_solved": 7
     }
   ]
 }

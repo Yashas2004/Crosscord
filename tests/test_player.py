@@ -2,7 +2,7 @@ import json
 
 import pytest
 
-from learner import learn, new_policy
+from learner import learn, log_as_markdown, log_entry, new_policy
 from metric import distance, evaluate
 from player import PERSONAS, build_input, play
 
@@ -17,7 +17,7 @@ def fake_player(guesses_by_pass, prompts=None):
     """An LLM stand-in that returns prepared (guess, confidence) pairs for each pass."""
     replies = iter(guesses_by_pass)
 
-    def ask_llm(model, prompt):
+    def ask_llm(model, prompt, job):
         if prompts is not None:
             prompts.append(prompt)
         return {"guesses": [{"word": w, "guess": g, "confidence": c} for w, (g, c) in next(replies).items()]}
@@ -58,10 +58,24 @@ def test_player_input_leaks_nothing():
     assert all(set(clue) == {"id", "clue", "length", "pattern"} for clue in visible["clues"])
 
 
-def test_unreached_words_are_not_counted_as_misses():
+def fake_lessons(model, prompt, job):
+    return {"lessons": [
+        {"text": "Name the event so only one answer fits.", "evidence": ["r1:1D"]},
+        {"text": "Clue WICKET with the score.", "evidence": ["r1:2D"]},
+        {"text": "No evidence for this one.", "evidence": ["r9:9Z"]}]}
+
+
+def test_learner_counts_reached_words_and_filters_lessons():
     result = play("sports_fan", ARTICLES, WORDS, fake_player([{}, {}]))
-    policy = learn(new_policy(), WORDS, [result])
-    assert sum(c["tried"] for c in policy["cells"].values()) == 3
+    old = new_policy()
+    new = learn(old, "r1", WORDS, [result], fake_lessons)
+    assert sum(c["tried"] for c in new["cells"].values()) == 3  # 5 unreached words not counted
+    assert sum(c["tried"] for c in old["cells"].values()) == 0  # the old version is untouched
+    assert [lesson["evidence"] for lesson in new["lessons"]] == [["r1:1D"]]
+
+    entry = log_entry({**SAMPLE, "plays": [result]}, old, new)
+    assert entry["words_solved"] == {"sports_fan": 0} and len(entry["lessons_added"]) == 1
+    assert "sports_fan: 0 of 8" in log_as_markdown([entry])
 
 
 def test_metric():

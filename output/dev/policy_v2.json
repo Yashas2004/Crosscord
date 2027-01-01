@@ -2,37 +2,67 @@
   "version": 2,
   "cells": {
     "full|headline|direct": {
-      "solved": 2,
+      "solved": 1,
       "tried": 2
     },
     "full|headline|oblique": {
-      "solved": 2,
-      "tried": 3
+      "solved": 5,
+      "tried": 7
     },
     "full|body|direct": {
-      "solved": 0,
-      "tried": 2
+      "solved": 5,
+      "tried": 5
     },
     "full|body|oblique": {
-      "solved": 7,
-      "tried": 9
+      "solved": 1,
+      "tried": 2
     },
     "headlines|headline|direct": {
-      "solved": 4,
+      "solved": 3,
       "tried": 4
     },
     "headlines|headline|oblique": {
-      "solved": 2,
-      "tried": 6
+      "solved": 13,
+      "tried": 14
     },
     "headlines|body|direct": {
       "solved": 0,
-      "tried": 4
+      "tried": 9
     },
     "headlines|body|oblique": {
-      "solved": 12,
-      "tried": 18
+      "solved": 0,
+      "tried": 4
     }
   },
-  "lessons": []
+  "lessons": [
+    {
+      "text": "Include one unmistakable detail (e.g., a specific award, date, or quote) so only the correct answer fits.",
+      "evidence": [
+        "dev-2:1D",
+        "dev-2:3D",
+        "dev-2:4A",
+        "dev-2:8A"
+      ]
+    },
+    {
+      "text": "Avoid metaphorical or figurative phrasing that can suggest alternative answers.",
+      "evidence": [
+        "dev-2:2D"
+      ]
+    },
+    {
+      "text": "In direct clues, mention a specific role or title of the answer to anchor it.",
+      "evidence": [
+        "dev-2:5D",
+        "dev-2:6A"
+      ]
+    },
+    {
+      "text": "Avoid vague adjectives; use concrete, news‑specific facts that uniquely identify the answer.",
+      "evidence": [
+        "dev-2:5D",
+        "dev-2:7A"
+      ]
+    }
+  ]
 }

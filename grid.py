@@ -1,20 +1,28 @@
 """Fill a 9x9 grid with 8 connected words by backtracking. No LLM here."""
 import random
+from collections import Counter
 
 SIZE = 9
 WORDS = 8
+MAX_PER_ARTICLE = 2
+MIN_ARTICLES = 5
 TOPICS = {"sports", "entertainment", "current_affairs"}
 ACROSS, DOWN = (0, 1), (1, 0)
 
 
 def find_grids(candidates, seed, want=200):
-    """Collect different valid layouts. Each try starts from a freshly shuffled list."""
+    """Collect different valid layouts.
+
+    Each try leans by a random amount towards headline or body words. So the layouts cover every
+    mix, and the learned table, not this search, decides which mix is used.
+    """
     rng = random.Random(seed)
     layouts, seen = [], set()
     for _ in range(want * 5):
         if len(layouts) == want:
             break
-        layout = fill({}, [], candidates, rng, [400])
+        lean = rng.random()
+        layout = fill({}, [], candidates, rng, lean, [400])
         if layout:
             key = frozenset((w["answer"], row, col) for w, row, col, _ in layout)
             if key not in seen:
@@ -23,24 +31,28 @@ def find_grids(candidates, seed, want=200):
     return layouts
 
 
-def fill(cells, placed, candidates, rng, budget):
+def fill(cells, placed, candidates, rng, lean, budget):
     """Add one word, recurse, and undo it if the rest cannot be completed."""
     if len(placed) == WORDS:
-        return placed if {w["topic"] for w, *_ in placed} >= TOPICS else None
+        topics = {w["topic"] for w, *_ in placed}
+        articles = {w["article_id"] for w, *_ in placed}
+        return placed if topics >= TOPICS and len(articles) >= MIN_ARTICLES else None
     if budget[0] <= 0:
         return None
     budget[0] -= 1
 
     used = {w["answer"] for w, *_ in placed}
-    unused = [w for w in candidates if w["answer"] not in used]
-    rng.shuffle(unused)
+    from_article = Counter(w["article_id"] for w, *_ in placed)
+    unused = [w for w in candidates
+              if w["answer"] not in used and from_article[w["article_id"]] < MAX_PER_ARTICLE]
+    unused.sort(key=lambda w: rng.random() * (lean if w["in_headline"] else 1 - lean), reverse=True)
     for word in unused:
         spots = find_spots(cells, word["answer"], rng)
         for row, col, step in spots[:2]:
             new_cells = dict(cells)
             for i, letter in enumerate(word["answer"]):
                 new_cells[row + i * step[0], col + i * step[1]] = letter
-            result = fill(new_cells, placed + [(word, row, col, step)], candidates, rng, budget)
+            result = fill(new_cells, placed + [(word, row, col, step)], candidates, rng, lean, budget)
             if result:
                 return result
     return None

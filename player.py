@@ -49,7 +49,7 @@ def get_guesses(persona, articles, words, solved_ids, tried_ids, ask_llm):
     visible["clues"] = [c for c in visible["clues"] if c["id"] not in tried_ids]
     prompt = Path("prompts/play.txt").read_text(encoding="utf-8")
     prompt = prompt.replace("{input}", json.dumps(visible, ensure_ascii=False, indent=1))
-    reply = ask_llm(PLAYER_MODEL, prompt)
+    reply = ask_llm(PLAYER_MODEL, prompt, "play")
 
     guesses = {clue["id"]: ("", 0.0) for clue in visible["clues"]}
     lengths = {clue["id"]: clue["length"] for clue in visible["clues"]}

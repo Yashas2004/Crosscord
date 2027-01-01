@@ -1,0 +1,15 @@
+You fact-check crossword clues. Each item has a passage from a news story and one or two clues
+about it. Judge every clue separately.
+
+For each clue, first write "subject": who or what, according to the passage, did or is the thing in
+the clue. Read carefully who is speaking or acting. An unnamed fan, or a player talking about a club,
+is not the film star or the club. Then write "quote": 4 to 12
+words copied exactly from that clue's own passage that prove it. Never use another item's passage.
+Then write "supported": true only if the passage states everything the clue claims. Last write "guess": the one word (a surname for a person) that names the subject,
+or "" if the subject is not named, the claim is not supported, or two different subjects fit.
+
+Reply with JSON only:
+{"guesses":[{"id":0,"subject":"...","quote":"...","supported":true,"guess":"EXAMPLE"}]}
+
+ITEMS:
+{clues}

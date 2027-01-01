@@ -3,36 +3,67 @@
   "cells": {
     "full|headline|direct": {
       "solved": 0,
-      "tried": 0
+      "tried": 1
     },
     "full|headline|oblique": {
-      "solved": 2,
-      "tried": 3
+      "solved": 1,
+      "tried": 1
     },
     "full|body|direct": {
-      "solved": 0,
-      "tried": 2
+      "solved": 1,
+      "tried": 1
     },
     "full|body|oblique": {
-      "solved": 2,
-      "tried": 3
+      "solved": 4,
+      "tried": 5
     },
     "headlines|headline|direct": {
-      "solved": 0,
-      "tried": 0
+      "solved": 2,
+      "tried": 2
     },
     "headlines|headline|oblique": {
-      "solved": 2,
-      "tried": 6
+      "solved": 1,
+      "tried": 1
     },
     "headlines|body|direct": {
       "solved": 0,
-      "tried": 4
+      "tried": 1
     },
     "headlines|body|oblique": {
-      "solved": 3,
-      "tried": 6
+      "solved": 0,
+      "tried": 7
     }
   },
-  "lessons": []
+  "lessons": [
+    {
+      "text": "Include a unique, concrete detail (e.g., exact height, age) that only the answer possesses.",
+      "evidence": [
+        "dev-1:6D"
+      ]
+    },
+    {
+      "text": "When using a direct clue, name a specific person or entity involved to anchor the answer.",
+      "evidence": [
+        "dev-1:5A"
+      ]
+    },
+    {
+      "text": "Avoid vague occupational descriptions; add a distinctive action or context.",
+      "evidence": [
+        "dev-1:1D"
+      ]
+    },
+    {
+      "text": "Ensure the fact chosen cannot plausibly apply to another plausible answer; eliminate ambiguity.",
+      "evidence": [
+        "dev-1:2A"
+      ]
+    },
+    {
+      "text": "Oblique clues should reference a notable event or outcome that only the target is linked to.",
+      "evidence": [
+        "dev-1:4D"
+      ]
+    }
+  ]
 }

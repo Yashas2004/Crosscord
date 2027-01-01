@@ -1,0 +1,30 @@
+You coach a clue writer for a news crossword. Three people played the latest puzzle. Each should
+solve 5 or 6 of the 8 words: fewer means the clues were too hard, more means too easy.
+
+Below are their scores, every clue with what each person did, and the current lessons.
+
+Return the updated list of lessons, at most 5. Keep the ones that still hold, change or drop the ones
+the results contradict, and add a new one only if these results support it.
+
+Each lesson must:
+- be one short instruction about HOW to word clues (at most 25 words)
+- work for any day's news: no names, answers or stories from this puzzle
+- list as evidence the ids of the clues that support it
+
+The clue writer always follows these fixed rules, so do not repeat or contradict them: one plain
+sentence, one fact from the day's story, says what kind of thing the answer is ("this company"),
+never names the answer, and cannot be solved without the news. "direct" clues name the other people
+and places involved; "oblique" clues describe them. Lessons should cover what these rules leave open,
+such as which kind of fact or detail makes a clue easier or harder.
+
+If a wrong guess would also have fitted the clue, the clue was ambiguous. That is worth a lesson.
+
+Reply with JSON only: {"lessons":[{"text":"...","evidence":["round-1:4D"]}]}
+
+SCORES (words solved out of 8): {scores}
+
+CURRENT LESSONS:
+{lessons}
+
+RESULTS:
+{results}

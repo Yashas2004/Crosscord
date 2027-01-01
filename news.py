@@ -17,6 +17,10 @@ ARTICLES_PER_TOPIC = 8
 MAX_WORDS = 400
 SKIP = re.compile(r"\blive\b|quiz|crossword|in review|of the year|best .* of 20\d\d|as it happened", re.I)
 
+# Grim stories make poor puzzles. They are used only when a topic has too few others.
+GRIM = re.compile(r"obituar|kill|murder|dead|death|\bdie[sd]?\b|dying|shoot|\bshot|\bguns?\b|stabb|rape|abuse|assault|"
+                  r"cancer|suicide|terror|bomb|massacre|victim|funeral|genocide|famine|epstein|\bsex", re.I)
+
 
 def words_in(text):
     """The words of a text as plain capital letters: "Pelé's win" -> PELE, S, WIN."""
@@ -38,11 +42,15 @@ def get_news(day):
         found = usable(fetch(day, sections), day)
         if len(found) < ARTICLES_PER_TOPIC:
             print(f"  warning: only {len(found)} {topic} articles on {day}")
-        for item in spread(found, ARTICLES_PER_TOPIC):
+        pleasant = [item for item in found if not GRIM.search(item["webTitle"])]
+        grim = [item for item in found if GRIM.search(item["webTitle"])]
+        chosen = spread(pleasant, ARTICLES_PER_TOPIC)
+        chosen += grim[:ARTICLES_PER_TOPIC - len(chosen)]
+        for item in chosen:
             articles.append({
                 "id": f"a{len(articles) + 1:02d}",
                 "topic": topic,
-                "headline": item["webTitle"].strip(),
+                "headline": item["webTitle"].split(" | ")[0].strip(),
                 "body": " ".join(item["fields"]["bodyText"].split()[:MAX_WORDS]),
                 "url": item["webUrl"],
                 "published_date": item["webPublicationDate"][:10],

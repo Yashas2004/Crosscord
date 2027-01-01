@@ -2,126 +2,126 @@
   "puzzle_id": "dev-1",
   "news_date": "2026-12-18",
   "grid": [
-    "##GROWTH#",
-    "#D###A##S",
-    "#H###G##T",
-    "PALACE##A",
-    "#B######D",
-    "BILBAO##I",
-    "####B###U",
-    "###MUSEUM",
-    "#########"
+    "#####H###",
+    "COBB#U###",
+    "A###NANDA",
+    "R##B#N###",
+    "R#WANG#S#",
+    "I##K###M#",
+    "CORECIVIC",
+    "K##R###T#",
+    "#######S#"
   ],
   "words": [
     {
-      "id": "1A",
-      "direction": "across",
+      "id": "1D",
+      "direction": "down",
       "row": 1,
-      "col": 3,
-      "answer": "GROWTH",
-      "clue": "Museum aims to expand by streamlining operations and adapting culturally.",
-      "topic": "entertainment",
+      "col": 6,
+      "answer": "HUANG",
+      "clue": "This medical professional trains artificial intelligence models to interpret patient scans.",
+      "topic": "current_affairs",
       "source": {
-        "title": "Guggenheim museum lays off dozens in New York, days after opening $1bn Abu Dhabi outpost",
-        "url": "https://www.theguardian.com/culture/2026/dec/18/guggenheim-museum-new-york-layoffs",
+        "title": "Doctors fear AI could hurt patients, but they’re still training it",
+        "url": "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "COBB",
+      "clue": "This court official ruled that the explorer's care needed further investigation.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Ranulph Fiennes’s wife has lasting power of attorney suspended",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/18/ranulph-fiennes-wife-power-of-attorney-suspended",
         "published_date": "2026-12-18"
       }
     },
     {
       "id": "2D",
       "direction": "down",
-      "row": 1,
-      "col": 6,
-      "answer": "WAGE",
-      "clue": "Detainees allege pay theft by private prison contractor.",
-      "topic": "current_affairs",
+      "row": 2,
+      "col": 1,
+      "answer": "CARRICK",
+      "clue": "This coach oversaw a victory at the Emirates Stadium last year.",
+      "topic": "sports",
       "source": {
-        "title": "Immigrant detainees sue ICE contractor over wages as low as $3 a shift",
-        "url": "https://www.theguardian.com/us-news/2026/dec/18/corecivic-lawsuit-wage-theft",
+        "title": "‘Dangerous’ Manchester United too good to go down, insists Mikel Arteta",
+        "url": "https://www.theguardian.com/football/2026/dec/18/manchester-united-too-good-to-go-down-insists-mikel-arteta-arsenal",
         "published_date": "2026-12-18"
       }
     },
     {
-      "id": "3D",
-      "direction": "down",
-      "row": 2,
-      "col": 2,
-      "answer": "DHABI",
-      "clue": "Museum opened its billion‑dollar flagship in UAE’s capital last week.",
-      "topic": "entertainment",
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 5,
+      "answer": "NANDA",
+      "clue": "This researcher resigned from Google's AI division to warn about industry risks.",
+      "topic": "current_affairs",
       "source": {
-        "title": "Guggenheim museum lays off dozens in New York, days after opening $1bn Abu Dhabi outpost",
-        "url": "https://www.theguardian.com/culture/2026/dec/18/guggenheim-museum-new-york-layoffs",
+        "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+        "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
         "published_date": "2026-12-18"
       }
     },
     {
       "id": "4D",
       "direction": "down",
-      "row": 2,
-      "col": 9,
-      "answer": "STADIUM",
-      "clue": "Weekend matches set for Gtech Community arena, overseen by referee Bramall.",
+      "row": 4,
+      "col": 4,
+      "answer": "BAKER",
+      "clue": "This 23-year-old dismissed the opposing captain and top scorer.",
       "topic": "sports",
       "source": {
-        "title": "Premier League team news: predicted lineups for the weekend action",
-        "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-team-news-predicted-lineups-for-the-weekend-action",
+        "title": "South Africa admit they were ‘well and truly outplayed’ by Baker and England",
+        "url": "https://www.theguardian.com/sport/2026/dec/18/cricket-first-test-day-two-south-africa-admit-they-were-well-and-truly-outplayed-by-baker-and-england",
         "published_date": "2026-12-18"
       }
     },
     {
       "id": "5A",
       "direction": "across",
-      "row": 4,
-      "col": 1,
-      "answer": "PALACE",
-      "clue": "United fell 2‑1 at the royal residence hosting Crystal’s home side.",
+      "row": 5,
+      "col": 3,
+      "answer": "WANG",
+      "clue": "This pianist performed encores that stunned the audience into deep silence.",
+      "topic": "entertainment",
+      "source": {
+        "title": "LSO/Gimeno/Wang review – Yuja Wang’s virtuosity seems plugged into the mains",
+        "url": "https://www.theguardian.com/music/2026/dec/18/yuja-wang-gustavo-gimeno-lso-barbican-review",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 8,
+      "answer": "SMITS",
+      "clue": "This player stood nearly 6ft 10in by age 14.",
       "topic": "sports",
       "source": {
-        "title": "Premier League news: Pochettino denies United must spend big and backs Rashford",
-        "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-news-manchester-united-city",
+        "title": "‘What the heck is soda?’ Two generations of basketball stars on coming to America",
+        "url": "https://www.theguardian.com/sport/2026/dec/18/rik-smits-dominique-malonga-international-basketball-nba-wnba",
         "published_date": "2026-12-18"
       }
     },
     {
-      "id": "6A",
+      "id": "7A",
       "direction": "across",
-      "row": 6,
+      "row": 7,
       "col": 1,
-      "answer": "BILBAO",
-      "clue": "Guggenheim launched its first European branch in a Spanish port in 1997.",
-      "topic": "entertainment",
+      "answer": "CORECIVIC",
+      "clue": "This private operator was accused of stealing wages from people held in New Mexico.",
+      "topic": "current_affairs",
       "source": {
-        "title": "Guggenheim museum lays off dozens in New York, days after opening $1bn Abu Dhabi outpost",
-        "url": "https://www.theguardian.com/culture/2026/dec/18/guggenheim-museum-new-york-layoffs",
-        "published_date": "2026-12-18"
-      }
-    },
-    {
-      "id": "7D",
-      "direction": "down",
-      "row": 6,
-      "col": 5,
-      "answer": "ABU",
-      "clue": "Museum inaugurated its billion‑dollar outpost in a UAE city recently.",
-      "topic": "entertainment",
-      "source": {
-        "title": "Guggenheim museum lays off dozens in New York, days after opening $1bn Abu Dhabi outpost",
-        "url": "https://www.theguardian.com/culture/2026/dec/18/guggenheim-museum-new-york-layoffs",
-        "published_date": "2026-12-18"
-      }
-    },
-    {
-      "id": "8A",
-      "direction": "across",
-      "row": 8,
-      "col": 4,
-      "answer": "MUSEUM",
-      "clue": "Guggenheim institution in New York announces layoff of thirty‑six staff members.",
-      "topic": "entertainment",
-      "source": {
-        "title": "Guggenheim museum lays off dozens in New York, days after opening $1bn Abu Dhabi outpost",
-        "url": "https://www.theguardian.com/culture/2026/dec/18/guggenheim-museum-new-york-layoffs",
+        "title": "Immigrant detainees sue ICE contractor over wages as low as $3 a shift",
+        "url": "https://www.theguardian.com/us-news/2026/dec/18/corecivic-lawsuit-wage-theft",
         "published_date": "2026-12-18"
       }
     }
@@ -131,101 +131,85 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "5A",
-          "guess": "PALACE"
+          "word": "4D",
+          "guess": "BAKER"
         },
         {
-          "word": "6A",
-          "guess": "BILBAO"
-        },
-        {
-          "word": "7D",
-          "guess": "UAE"
+          "word": "6D",
+          "guess": "SMITS"
         },
         {
           "word": "2D",
-          "guess": "SUIT"
+          "guess": "CARRICK"
         },
         {
-          "word": "8A",
-          "guess": "MUSEUM"
+          "word": "5A",
+          "guess": "WANG"
         },
         {
-          "word": "3D",
-          "guess": "ABUJA"
+          "word": "2A",
+          "guess": "WIFE"
         },
         {
-          "word": "1A",
+          "word": "1D",
           "guess": ""
         },
         {
-          "word": "4D",
+          "word": "3A",
           "guess": ""
         }
       ],
       "gave_up": true,
-      "words_solved": 3
+      "words_solved": 4
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "6A",
-          "guess": "BILBAO"
-        },
-        {
-          "word": "7D",
-          "guess": "ABU"
-        },
-        {
-          "word": "1A",
-          "guess": "REDUCE"
-        },
-        {
-          "word": "2D",
-          "guess": "SUES"
-        },
-        {
-          "word": "8A",
-          "guess": "MUSEUM"
-        },
-        {
           "word": "5A",
-          "guess": "PALACE"
+          "guess": "YUJA"
         },
         {
-          "word": "3D",
+          "word": "6D",
+          "guess": "BAKER"
+        },
+        {
+          "word": "1D",
           "guess": ""
         },
         {
-          "word": "4D",
+          "word": "2A",
           "guess": ""
         }
       ],
-      "gave_up": false,
-      "words_solved": 4
+      "gave_up": true,
+      "words_solved": 0
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "7D",
-          "guess": "UAE"
+          "word": "7A",
+          "guess": "CORECIVIC"
+        },
+        {
+          "word": "3A",
+          "guess": "NANDA"
         },
         {
           "word": "4D",
-          "guess": "LINEUPS"
+          "guess": "BAKER"
         },
         {
-          "word": "6A",
-          "guess": "BILBAO"
+          "word": "5A",
+          "guess": "WANG"
         },
         {
-          "word": "8A",
-          "guess": "MUSEUM"
+          "word": "2A",
+          "guess": "COBB"
         },
         {
-          "word": "1A",
+          "word": "1D",
           "guess": ""
         },
         {
@@ -233,16 +217,12 @@
           "guess": ""
         },
         {
-          "word": "3D",
-          "guess": ""
-        },
-        {
-          "word": "5A",
+          "word": "6D",
           "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 2
+      "words_solved": 5
     }
   ]
 }

@@ -9,13 +9,17 @@ The dubdub assignment asks for a creator agent that improves over 5 rounds using
 ## 1. Where the design is weak, and what to do
 
 **1. Token quota is the limit, not call count.** Groq's page lists 10 requests/min, 100/day, 8K tokens/min and 200K tokens/day for `gpt-oss-120b`. The page was unclear whether those are the free-plan figures. The player needs about 460K tokens, so it cannot run on Groq. Gemini no longer publishes free limits; they appear only in your AI Studio.
-- Player and word proposals: `gemini-3.5-flash-lite` (user-reported limit 1,000-1,500 requests/day). Clues and lessons: Groq `openai/gpt-oss-120b`.
-- Milestone 0 finding: `gemini-3.8-flash` and `gemini-3.6-flash` timed out on one-line prompts, so they are not used. Groq's 8K tokens/min cannot hold a full proposal prompt.
-- The clue writer and the player come from different model families, so they are less likely to share quirks. The word proposer shares the player's model; code checks every proposed word.
+- **Current split (milestone 4).** Groq limits each model separately: 100 calls and 200K tokens a day, refilled continuously.
+  - Player: Gemini `gemini-3.5-flash-lite` (user-reported 1,000-1,500 requests/day), used for nothing else.
+  - Word proposals (one call per topic) and fact check: Groq `openai/gpt-oss-20b`.
+  - Clues and blind check: Groq `qwen/qwen3.8-27b` (reasoning off, max 1,000 output tokens/min).
+  - Lessons: Groq `openai/gpt-oss-120b`.
+- Milestone 0 finding: `gemini-3.8-flash` and `gemini-3.6-flash` timed out on one-line prompts, so they are not used.
+- No creator job uses the player's model, so the player is less likely to share the creator's quirks.
 
 **2. The player must never fall back to another model.** The brief says it "never changes". A silent switch on a 429 would corrupt the learning signal. Wait and retry, or stop and resume from cache.
 
-**3. Don't write clues for 30 words.** 22 of them are thrown away, and clue quality is what reviewers will feel. Propose about 30 words, fill the grid, then write 8 clues with the current lessons. This is still 2 calls per puzzle.
+**3. Clues for all words, before the grid (reversed in milestone 4).** We first wrote only 8 clues after filling the grid. About 40% failed the checks, and replacing words one by one took 5-6 rounds per puzzle. Now all proposed words get a direct and an oblique clue in 3 topic batches, and the grid uses only words whose clues passed. Cost is fixed: 9 Groq calls per puzzle, plus 3 per news day for proposals.
 
 **4. "Changes policy.json" is too vague to learn from.** An LLM editing free-form settings on 3 scores per round will drift. Split the learner in two:
 - **Code** keeps a solve-rate table and picks the grid closest to the target. This does most of the work.
@@ -47,9 +51,9 @@ The dubdub assignment asks for a creator agent that improves over 5 rounds using
 ## 2. How it works
 
 ```
-news(day) -> propose ~30 words -> choose grid with policy -> write 8 clues -> 3 personas play
-                                       ^                          ^                  |
-                                  solve-rate table            lessons  <--- learner --
+news(day) -> propose ~30 words -> write and check clues -> choose grid with policy -> 3 personas play
+                                          ^                          ^                    |
+                                       lessons               solve-rate table <-- learner --
 ```
 
 **News pool:** up to 8 articles per topic. Bodies are cut to about 400 words, and the creator sees the same cut text as the player, so every answer is reachable. Skip liveblogs and year-end round-ups.
@@ -61,7 +65,12 @@ news(day) -> propose ~30 words -> choose grid with policy -> write 8 clues -> 3 
 
 **Grid:** backtracking with a fixed seed collects up to about 200 valid grids. No accidental runs, all words connected, at least one word per topic. For each grid, try direct/oblique clue combinations and keep the one whose expected solves are closest to 5.5 for every persona. **In training rounds, when options score within 0.25 of the best, pick the one using the least-tried table cells, so the table explores.** Eval and final runs do not explore.
 
-**Clue checks (code):** clue does not contain the answer or an obvious variant. One retry for failing clues, then swap to the next grid.
+**Clue checks:**
+- Code: one sentence, says what the answer is, no answer or first name, every name and number is in the article.
+- Blind check: a model without the news must NOT solve it, so general knowledge is not enough.
+- Fact check: a model with the passage must reach our answer and quote its evidence; code checks the quote is in that word's own passage.
+
+**Puzzle rules:** at most 2 words per article, at least 5 articles, no half-names (ABU, CITY), no lower-case word used in 3+ articles, no grim stories. The headline/body mix is never set by hand: proposals ask for both kinds, the grid search offers every mix, and the table chooses.
 
 **Player, at most 2 calls per persona:**
 1. It sees its reading pack, the clues and the lengths, and returns guesses with confidence. Code plays **only guesses with confidence >= 0.7** (and the right length), highest first. Everything else is deferred and is not a miss.
@@ -120,7 +129,7 @@ player.py         reading packs, two passes, miss limits, scoring
 metric.py         success metric: scores in band, mean distance
 learner.py        table update, lessons, improvement log
 prompts/          propose.txt, clue.txt, play.txt, lessons.txt
-tests/            test_grid.py, test_player.py, test_learner.py
+tests/            test_grid.py, test_clues.py, test_player.py
 policies/         policy_v0.json ... policy_v5.json
 output/           rounds/, eval/, final/, improvement_log.*
 README.md  WRITEUP.md  requirements.txt  .env.example
@@ -133,16 +142,15 @@ check_puzzle.py   unchanged; run.py calls its check() on every puzzle
 
 11 news days and 14 puzzles (5 rounds + 3 final + 3 days × 2 creators).
 
-| Step | Provider | Calls | Input tokens |
+| Step | Model | Calls | Tokens |
 |---|---|---|---|
-| News, 1 per topic per day | Guardian | 33 | - |
-| Propose words, 1 per day | Gemini Flash-Lite | 11 | ~150K |
-| Write clues, 1 per puzzle + retries | Groq | 14-20 | ~50K |
-| Lessons, 1 per round | Groq | 5 | ~10K |
-| Play, 14 × 3 personas × 2 passes | Gemini Flash-Lite | up to 84 | ~460K |
-| **LLM total** | | **~115-120** | **~670K** |
-
-Allow about 150 LLM calls with retries, plus development on Dec 18. Token figures are my estimates; log real usage from the first call.
+| News, 3 per day | Guardian | 33 | - |
+| Propose words, 3 per day | gpt-oss-20b | 33 | ~110K |
+| Fact check, 3 per puzzle | gpt-oss-20b | 42 | ~118K |
+| Clues, 3 per puzzle | qwen3.8-27b | 42 | ~84K |
+| Blind check, 3 per puzzle | qwen3.8-27b | 42 | ~55K |
+| Lessons, 1 per round | gpt-oss-120b | 5 | ~10K |
+| Play, up to 6 per puzzle | gemini-3.5-flash-lite | 84, ~100 with retries | ~450K |
 
 **Rate limits:** a fixed gap between calls per model, obey `retry-after`, 4 retries with growing waits, then stop with a clear message. Gemini's daily quota resets at **13:30 IST**, so tonight and tomorrow morning share one quota.
 

@@ -1,14 +1,17 @@
 import json
+from collections import Counter
 
 from check_puzzle import check
-from creator import choose_layout, clue_problem
+from creator import check_words, choose_layout, clue_problem, is_half_name
 from grid import find_grids, number
 from learner import cell_name, new_policy
 
 ANSWERS = ("WICKET MEDAL TRAILER ALBUM ACTOR SINGER BUDGET MERGER STRIKER GOAL COACH ALBANIA TENNIS "
            "OSCAR DRAMA GUITAR COMEDY TARIFF SENATE BANK ROBOT MINISTER LEAGUE STAGE ART PARTS").split()
 TOPICS = ["sports", "entertainment", "current_affairs"]
-CANDIDATES = [{"answer": a, "topic": TOPICS[i % 3], "in_headline": i % 2 == 0} for i, a in enumerate(ANSWERS)]
+CANDIDATES = [{"answer": a, "topic": TOPICS[i % 3], "in_headline": i % 2 == 0,
+               "article_id": f"a{i % 9}",
+               "clues": {"direct": "This one.", "oblique": "This other one."}} for i, a in enumerate(ANSWERS)]
 
 
 def test_100_grids_pass_the_checker():
@@ -16,6 +19,8 @@ def test_100_grids_pass_the_checker():
     layouts = find_grids(CANDIDATES, seed="test", want=100)
     assert len(layouts) == 100
     for layout in layouts:
+        used = Counter(placed[0]["article_id"] for placed in layout)
+        assert len(used) >= 5 and max(used.values()) <= 2
         rows, words = number(layout)
         plays = [{**p, "attempts": [], "gave_up": False, "words_solved": 0} for p in sample["plays"]]
         words = [{**w, "clue": "a clue", "source": sample["words"][0]["source"]} for w in words]
@@ -28,15 +33,45 @@ def test_training_prefers_the_least_tried_cells():
     for name, counts in policy["cells"].items():
         if name.endswith("direct"):
             counts.update(solved=5, tried=10)
-    _, words = choose_layout(CANDIDATES, policy, "seed", explore=True)
-    assert {w["level"] for w in words} == {"oblique"}
+    layout = choose_layout(CANDIDATES, policy, "seed", explore=True)
+    assert {placed[0]["level"] for placed in layout} == {"oblique"}
+
+
+ARTICLE = {"id": "a1", "topic": "sports", "headline": "Marsh hits 102 as Perth wins",
+           "body": "Mitchell Marsh made 102 in Perth on Friday. Marsh praised the growth of the side in Abu Dhabi. "
+                   "Crystal Palace and Manchester City watched. City won."}
 
 
 def test_clue_problem():
-    assert clue_problem("The actor who won the big prize", "ACTOR")
-    assert clue_problem("He is acting in a new film", "ACTOR") == ""
-    assert clue_problem("Two rival airlines merged this week", "MERGER")
-    assert clue_problem("Deal turning two rival airlines into one", "MERGER") == ""
+    def problem(clue, answer="MARSH"):
+        return clue_problem(clue, answer, ARTICLE)
+    assert problem("This batter made 102 runs in Perth on Friday.") == ""
+    assert "contains" in problem("This Marsh made 102 runs on Friday.")
+    assert "not in the article" in problem("This batter made 150 runs in Perth.")
+    assert "not in the article" in problem("This batter made 102 runs in Sydney.")
+    assert "part of the answer" in problem("This Mitchell made 102 runs on Friday.")
+    assert "about the article" in problem("This name appears in the article about Perth.")
+    assert "say what" in problem("He made 102 runs in Perth on Friday.")
+    assert "one sentence" in problem("This batter made 102 in Perth. He won the match.")
+    assert "too close" in problem("This man bats on Mars and in Perth.")
+
+
+def test_half_names_are_rejected_but_surnames_are_fine():
+    text = ARTICLE["headline"] + ". " + ARTICLE["body"]
+    for half in ("ABU", "DHABI", "CRYSTAL", "PALACE", "CITY"):
+        assert is_half_name(half, text, "place")
+    assert is_half_name("MITCHELL", text, "surname")
+    assert not is_half_name("MARSH", text, "surname")
+    assert not is_half_name("PERTH", text, "place")
+
+
+def test_generic_and_invented_words_are_rejected():
+    articles = [{**ARTICLE, "id": f"a{i}"} for i in range(3)]
+    quote = "praised the growth of the side"
+    proposed = [{"answer": "GROWTH", "kind": "thing", "article_id": "a1", "evidence": quote},
+                {"answer": "SYDNEY", "kind": "place", "article_id": "a1", "evidence": "in Sydney"},
+                {"answer": "PERTH", "kind": "place", "article_id": "a1", "evidence": "made 102 in Perth"}]
+    assert [w["answer"] for w in check_words(proposed, articles)] == ["PERTH"]
 
 
 def test_cell_name_depends_on_what_the_persona_reads():

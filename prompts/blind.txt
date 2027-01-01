@@ -1,0 +1,8 @@
+Solve these crossword clues from general knowledge. You have not seen the news they refer to.
+"length" is the number of letters. Always give your single best guess, one word in capital letters,
+or "" if you have no idea at all.
+
+Reply with JSON only: {"guesses":[{"id":0,"guess":"EXAMPLE"}]}
+
+CLUES:
+{clues}

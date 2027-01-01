@@ -1,21 +1,27 @@
-You choose answers for a news crossword. Below is one day of news.
+You choose answers for a news crossword. Below are one day's articles on one topic.
 
-Pick 12 answers for EACH topic (36 in total) from the articles.
+Pick 2 answers from EACH article: one that is in the headline, if it has a suitable one, and one that
+is only in the body.
 
 Each answer must be:
 - one single word of 3 to 9 letters, A-Z only (no spaces, hyphens, digits or initials)
 - spelled exactly as it appears in the article
-- central to the story, so a reader of the article would remember it
-- a word people know: a person, place, team, title word, or a concrete noun
+- specific to this story: a person, place, team, organisation, title, or a distinctive object
+- a complete name by itself. The surname of a public figure is fine, but not of a
+  private person. Never use a first name, or part of a longer
+  name: from "Abu Dhabi", "Crystal Palace" or "New York" take nothing
+- never a generic or abstract word such as GROWTH, REPORT, COURT, TEAM, PLAN or MUSEUM
+- a name many readers would recognise, or one that is central to the story
+- not guessable from the topic alone: avoid countries, giant companies and government agencies
 - pleasant to meet in a puzzle: nothing about death, violence or abuse
 
-Mix short words (3-5 letters) with longer ones. Take some answers from headlines and some that
-appear only in the body. Use many different articles. Do not repeat an answer.
+Vary the lengths; short answers (3-6 letters) are especially useful. Do not repeat an answer.
 
-"evidence" is the sentence, or part of one (at most 25 words), that contains the answer. Copy it exactly.
+"kind" is one of: surname, place, team, organisation, title, thing.
+"evidence" is part of one sentence (at most 20 words) that contains the answer. Copy it exactly.
 
 Reply with JSON only:
-{"words":[{"answer":"WICKET","article_id":"a07","evidence":"exact quote containing wicket"}]}
+{"words":[{"answer":"BILBAO","kind":"place","article_id":"a07","evidence":"exact quote containing Bilbao"}]}
 
 ARTICLES:
 {articles}

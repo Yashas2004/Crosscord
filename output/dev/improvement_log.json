@@ -1,0 +1,73 @@
+[
+  {
+    "round": "dev-1",
+    "news_date": "2026-12-18",
+    "policy_used": 0,
+    "policy_after": 1,
+    "words_solved": {
+      "sports_fan": 4,
+      "entertainment_fan": 0,
+      "current_affairs_fan": 5
+    },
+    "in_band": 1,
+    "mean_distance": 2.0,
+    "table_changes": {
+      "full|headline|direct": {
+        "rate_before": 0.5,
+        "rate_after": 0.33,
+        "solved": 0,
+        "tried": 1
+      },
+      "full|headline|oblique": {
+        "rate_before": 0.5,
+        "rate_after": 0.67,
+        "solved": 1,
+        "tried": 1
+      },
+      "full|body|direct": {
+        "rate_before": 0.5,
+        "rate_after": 0.67,
+        "solved": 1,
+        "tried": 1
+      },
+      "full|body|oblique": {
+        "rate_before": 0.5,
+        "rate_after": 0.71,
+        "solved": 4,
+        "tried": 5
+      },
+      "headlines|headline|direct": {
+        "rate_before": 0.5,
+        "rate_after": 0.75,
+        "solved": 2,
+        "tried": 2
+      },
+      "headlines|headline|oblique": {
+        "rate_before": 0.5,
+        "rate_after": 0.67,
+        "solved": 1,
+        "tried": 1
+      },
+      "headlines|body|direct": {
+        "rate_before": 0.5,
+        "rate_after": 0.33,
+        "solved": 0,
+        "tried": 1
+      },
+      "headlines|body|oblique": {
+        "rate_before": 0.5,
+        "rate_after": 0.11,
+        "solved": 0,
+        "tried": 7
+      }
+    },
+    "lessons_added": [
+      "Include a unique, concrete detail (e.g., exact height, age) that only the answer possesses.",
+      "When using a direct clue, name a specific person or entity involved to anchor the answer.",
+      "Avoid vague occupational descriptions; add a distinctive action or context.",
+      "Ensure the fact chosen cannot plausibly apply to another plausible answer; eliminate ambiguity.",
+      "Oblique clues should reference a notable event or outcome that only the target is linked to."
+    ],
+    "lessons_removed": []
+  }
+]
