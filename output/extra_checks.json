@@ -1,0 +1,1082 @@
+{
+  "eval_played_again": [
+    {
+      "puzzle": "eval-first-1",
+      "plays": [
+        {
+          "persona": "sports_fan",
+          "attempts": [
+            {
+              "word": "1D",
+              "guess": "SMITH"
+            },
+            {
+              "word": "2D",
+              "guess": "WATKINS"
+            },
+            {
+              "word": "3D",
+              "guess": "MEAD"
+            },
+            {
+              "word": "5D",
+              "guess": "ALONSO"
+            },
+            {
+              "word": "6D",
+              "guess": "ROOT"
+            },
+            {
+              "word": "7A",
+              "guess": "MORRISON"
+            },
+            {
+              "word": "4A",
+              "guess": ""
+            },
+            {
+              "word": "8A",
+              "guess": ""
+            }
+          ],
+          "gave_up": false,
+          "words_solved": 6
+        },
+        {
+          "persona": "entertainment_fan",
+          "attempts": [
+            {
+              "word": "1D",
+              "guess": "SMITH"
+            },
+            {
+              "word": "2D",
+              "guess": "WATKINS"
+            },
+            {
+              "word": "3D",
+              "guess": "MEAD"
+            },
+            {
+              "word": "4A",
+              "guess": "ELLIOTT"
+            },
+            {
+              "word": "5D",
+              "guess": "ALONSO"
+            },
+            {
+              "word": "7A",
+              "guess": "MORRISON"
+            },
+            {
+              "word": "8A",
+              "guess": "ALTMAN"
+            },
+            {
+              "word": "6D",
+              "guess": "ROOT"
+            }
+          ],
+          "gave_up": false,
+          "words_solved": 8
+        },
+        {
+          "persona": "current_affairs_fan",
+          "attempts": [
+            {
+              "word": "1D",
+              "guess": "SMITH"
+            },
+            {
+              "word": "7A",
+              "guess": "MORRISON"
+            },
+            {
+              "word": "2D",
+              "guess": "WATKINS"
+            },
+            {
+              "word": "3D",
+              "guess": "MEAD"
+            },
+            {
+              "word": "5D",
+              "guess": "ALONSO"
+            },
+            {
+              "word": "4A",
+              "guess": ""
+            },
+            {
+              "word": "6D",
+              "guess": ""
+            },
+            {
+              "word": "8A",
+              "guess": ""
+            }
+          ],
+          "gave_up": false,
+          "words_solved": 5
+        }
+      ],
+      "first_time": [
+        6,
+        8,
+        5
+      ],
+      "second_time": [
+        6,
+        8,
+        5
+      ]
+    },
+    {
+      "puzzle": "eval-first-2",
+      "plays": [
+        {
+          "persona": "sports_fan",
+          "attempts": [
+            {
+              "word": "1A",
+              "guess": "ANTONELLI"
+            },
+            {
+              "word": "4D",
+              "guess": "PENNANT"
+            },
+            {
+              "word": "7A",
+              "guess": "BURNHAM"
+            },
+            {
+              "word": "8A",
+              "guess": "SAVELL"
+            },
+            {
+              "word": "2D",
+              "guess": ""
+            },
+            {
+              "word": "3A",
+              "guess": ""
+            },
+            {
+              "word": "5D",
+              "guess": ""
+            }
+          ],
+          "gave_up": true,
+          "words_solved": 4
+        },
+        {
+          "persona": "entertainment_fan",
+          "attempts": [
+            {
+              "word": "7A",
+              "guess": "BURNHAM"
+            },
+            {
+              "word": "8A",
+              "guess": "SAVELL"
+            },
+            {
+              "word": "1A",
+              "guess": ""
+            },
+            {
+              "word": "2D",
+              "guess": ""
+            },
+            {
+              "word": "3A",
+              "guess": ""
+            },
+            {
+              "word": "4D",
+              "guess": ""
+            }
+          ],
+          "gave_up": true,
+          "words_solved": 2
+        },
+        {
+          "persona": "current_affairs_fan",
+          "attempts": [
+            {
+              "word": "3A",
+              "guess": "INTERCEPT"
+            },
+            {
+              "word": "5D",
+              "guess": "DAVIS"
+            },
+            {
+              "word": "6D",
+              "guess": "ABRIL"
+            },
+            {
+              "word": "7A",
+              "guess": "BURNHAM"
+            },
+            {
+              "word": "8A",
+              "guess": "SAVELL"
+            },
+            {
+              "word": "1A",
+              "guess": ""
+            },
+            {
+              "word": "2D",
+              "guess": ""
+            },
+            {
+              "word": "4D",
+              "guess": ""
+            }
+          ],
+          "gave_up": false,
+          "words_solved": 5
+        }
+      ],
+      "first_time": [
+        3,
+        2,
+        4
+      ],
+      "second_time": [
+        4,
+        2,
+        5
+      ]
+    },
+    {
+      "puzzle": "eval-first-3",
+      "plays": [
+        {
+          "persona": "sports_fan",
+          "attempts": [
+            {
+              "word": "1D",
+              "guess": "NGUMOHA"
+            },
+            {
+              "word": "4A",
+              "guess": "NIJMAN"
+            },
+            {
+              "word": "5D",
+              "guess": "IRAOLA"
+            },
+            {
+              "word": "6D",
+              "guess": "MURPHY"
+            },
+            {
+              "word": "7A",
+              "guess": "LAZIO"
+            },
+            {
+              "word": "3A",
+              "guess": "EGGERS"
+            },
+            {
+              "word": "8A",
+              "guess": "SODA"
+            },
+            {
+              "word": "2D",
+              "guess": ""
+            }
+          ],
+          "gave_up": false,
+          "words_solved": 7
+        },
+        {
+          "persona": "entertainment_fan",
+          "attempts": [
+            {
+              "word": "3A",
+              "guess": "EGGERS"
+            },
+            {
+              "word": "5D",
+              "guess": "IRAOLA"
+            },
+            {
+              "word": "6D",
+              "guess": "MURPHY"
+            },
+            {
+              "word": "8A",
+              "guess": "SODA"
+            },
+            {
+              "word": "7A",
+              "guess": "LAZIO"
+            },
+            {
+              "word": "1D",
+              "guess": ""
+            },
+            {
+              "word": "2D",
+              "guess": ""
+            },
+            {
+              "word": "4A",
+              "guess": ""
+            }
+          ],
+          "gave_up": false,
+          "words_solved": 5
+        },
+        {
+          "persona": "current_affairs_fan",
+          "attempts": [
+            {
+              "word": "2D",
+              "guess": "DANIEL"
+            },
+            {
+              "word": "3A",
+              "guess": "EGGERS"
+            },
+            {
+              "word": "4A",
+              "guess": "GERWEN"
+            },
+            {
+              "word": "5D",
+              "guess": "IRAOLA"
+            },
+            {
+              "word": "6D",
+              "guess": "MURPHY"
+            },
+            {
+              "word": "8A",
+              "guess": "SODA"
+            },
+            {
+              "word": "7A",
+              "guess": "LAZIO"
+            },
+            {
+              "word": "1D",
+              "guess": ""
+            }
+          ],
+          "gave_up": false,
+          "words_solved": 5
+        }
+      ],
+      "first_time": [
+        6,
+        5,
+        5
+      ],
+      "second_time": [
+        7,
+        5,
+        5
+      ]
+    },
+    {
+      "puzzle": "eval-last-1",
+      "plays": [
+        {
+          "persona": "sports_fan",
+          "attempts": [
+            {
+              "word": "2D",
+              "guess": "JACKSON"
+            },
+            {
+              "word": "3D",
+              "guess": "MEAD"
+            },
+            {
+              "word": "5D",
+              "guess": "HOCHUL"
+            },
+            {
+              "word": "6A",
+              "guess": "ALONSO"
+            },
+            {
+              "word": "7D",
+              "guess": "ROOT"
+            },
+            {
+              "word": "1D",
+              "guess": ""
+            },
+            {
+              "word": "4A",
+              "guess": ""
+            },
+            {
+              "word": "8A",
+              "guess": ""
+            }
+          ],
+          "gave_up": true,
+          "words_solved": 5
+        },
+        {
+          "persona": "entertainment_fan",
+          "attempts": [
+            {
+              "word": "1D",
+              "guess": "ALTMAN"
+            },
+            {
+              "word": "5D",
+              "guess": "HOCHUL"
+            },
+            {
+              "word": "6A",
+              "guess": "ALONSO"
+            },
+            {
+              "word": "8A",
+              "guess": "ELLIOTT"
+            },
+            {
+              "word": "2D",
+              "guess": ""
+            },
+            {
+              "word": "3D",
+              "guess": ""
+            },
+            {
+              "word": "4A",
+              "guess": ""
+            },
+            {
+              "word": "7D",
+              "guess": ""
+            }
+          ],
+          "gave_up": true,
+          "words_solved": 4
+        },
+        {
+          "persona": "current_affairs_fan",
+          "attempts": [
+            {
+              "word": "3D",
+              "guess": "MEAD"
+            },
+            {
+              "word": "4A",
+              "guess": "BAILEY"
+            },
+            {
+              "word": "5D",
+              "guess": "HOCHUL"
+            },
+            {
+              "word": "6A",
+              "guess": "ALONSO"
+            },
+            {
+              "word": "1D",
+              "guess": ""
+            },
+            {
+              "word": "2D",
+              "guess": ""
+            },
+            {
+              "word": "7D",
+              "guess": ""
+            },
+            {
+              "word": "8A",
+              "guess": ""
+            }
+          ],
+          "gave_up": false,
+          "words_solved": 4
+        }
+      ],
+      "first_time": [
+        5,
+        5,
+        4
+      ],
+      "second_time": [
+        5,
+        4,
+        4
+      ]
+    },
+    {
+      "puzzle": "eval-last-2",
+      "plays": [
+        {
+          "persona": "sports_fan",
+          "attempts": [
+            {
+              "word": "1A",
+              "guess": "SAVELL"
+            },
+            {
+              "word": "2D",
+              "guess": "ANTONELLI"
+            },
+            {
+              "word": "3D",
+              "guess": "BURNHAM"
+            },
+            {
+              "word": "6A",
+              "guess": "KONSTAS"
+            },
+            {
+              "word": "5D",
+              "guess": "NURSE"
+            },
+            {
+              "word": "4A",
+              "guess": ""
+            },
+            {
+              "word": "7A",
+              "guess": ""
+            }
+          ],
+          "gave_up": true,
+          "words_solved": 4
+        },
+        {
+          "persona": "entertainment_fan",
+          "attempts": [
+            {
+              "word": "1A",
+              "guess": "SAVELL"
+            },
+            {
+              "word": "3D",
+              "guess": "BURNHAM"
+            },
+            {
+              "word": "4A",
+              "guess": "KAREN"
+            },
+            {
+              "word": "6A",
+              "guess": "KONSTAS"
+            },
+            {
+              "word": "8A",
+              "guess": "LEVINE"
+            },
+            {
+              "word": "2D",
+              "guess": ""
+            },
+            {
+              "word": "5D",
+              "guess": ""
+            },
+            {
+              "word": "7A",
+              "guess": ""
+            }
+          ],
+          "gave_up": false,
+          "words_solved": 4
+        },
+        {
+          "persona": "current_affairs_fan",
+          "attempts": [
+            {
+              "word": "3D",
+              "guess": "BURNHAM"
+            },
+            {
+              "word": "7A",
+              "guess": "ABRIL"
+            },
+            {
+              "word": "1A",
+              "guess": "SAVELL"
+            },
+            {
+              "word": "5D",
+              "guess": "DAVIS"
+            },
+            {
+              "word": "6A",
+              "guess": "KONSTAS"
+            },
+            {
+              "word": "2D",
+              "guess": ""
+            },
+            {
+              "word": "4A",
+              "guess": ""
+            },
+            {
+              "word": "8A",
+              "guess": ""
+            }
+          ],
+          "gave_up": false,
+          "words_solved": 5
+        }
+      ],
+      "first_time": [
+        4,
+        4,
+        5
+      ],
+      "second_time": [
+        4,
+        4,
+        5
+      ]
+    },
+    {
+      "puzzle": "eval-last-3",
+      "plays": [
+        {
+          "persona": "sports_fan",
+          "attempts": [
+            {
+              "word": "1D",
+              "guess": "SODA"
+            },
+            {
+              "word": "2A",
+              "guess": "EASTWOOD"
+            },
+            {
+              "word": "2D",
+              "guess": "EGGERS"
+            },
+            {
+              "word": "3A",
+              "guess": "NGUMOHA"
+            },
+            {
+              "word": "5D",
+              "guess": "JOYCE"
+            },
+            {
+              "word": "6A",
+              "guess": "MURPHY"
+            },
+            {
+              "word": "4D",
+              "guess": ""
+            },
+            {
+              "word": "7A",
+              "guess": ""
+            }
+          ],
+          "gave_up": false,
+          "words_solved": 6
+        },
+        {
+          "persona": "entertainment_fan",
+          "attempts": [
+            {
+              "word": "1D",
+              "guess": "SODA"
+            },
+            {
+              "word": "2A",
+              "guess": "EASTWOOD"
+            },
+            {
+              "word": "2D",
+              "guess": "EGGERS"
+            },
+            {
+              "word": "4D",
+              "guess": "HERMES"
+            },
+            {
+              "word": "6A",
+              "guess": "MURPHY"
+            },
+            {
+              "word": "3A",
+              "guess": "NGUMOHA"
+            },
+            {
+              "word": "5D",
+              "guess": ""
+            },
+            {
+              "word": "7A",
+              "guess": ""
+            }
+          ],
+          "gave_up": false,
+          "words_solved": 6
+        },
+        {
+          "persona": "current_affairs_fan",
+          "attempts": [
+            {
+              "word": "2D",
+              "guess": "EGGERS"
+            },
+            {
+              "word": "6A",
+              "guess": "MURPHY"
+            },
+            {
+              "word": "7A",
+              "guess": "DANIEL"
+            },
+            {
+              "word": "2A",
+              "guess": "EASTWOOD"
+            },
+            {
+              "word": "1D",
+              "guess": ""
+            },
+            {
+              "word": "3A",
+              "guess": ""
+            },
+            {
+              "word": "4D",
+              "guess": ""
+            },
+            {
+              "word": "5D",
+              "guess": ""
+            }
+          ],
+          "gave_up": false,
+          "words_solved": 3
+        }
+      ],
+      "first_time": [
+        5,
+        6,
+        3
+      ],
+      "second_time": [
+        6,
+        6,
+        3
+      ]
+    }
+  ],
+  "eval_played_again_summary": {
+    "first": {
+      "scores": [
+        [
+          "sports_fan",
+          6
+        ],
+        [
+          "entertainment_fan",
+          8
+        ],
+        [
+          "current_affairs_fan",
+          5
+        ],
+        [
+          "sports_fan",
+          4
+        ],
+        [
+          "entertainment_fan",
+          2
+        ],
+        [
+          "current_affairs_fan",
+          5
+        ],
+        [
+          "sports_fan",
+          7
+        ],
+        [
+          "entertainment_fan",
+          5
+        ],
+        [
+          "current_affairs_fan",
+          5
+        ]
+      ],
+      "in_band": 5,
+      "out_of": 9,
+      "mean_distance": 0.778
+    },
+    "last": {
+      "scores": [
+        [
+          "sports_fan",
+          5
+        ],
+        [
+          "entertainment_fan",
+          4
+        ],
+        [
+          "current_affairs_fan",
+          4
+        ],
+        [
+          "sports_fan",
+          4
+        ],
+        [
+          "entertainment_fan",
+          4
+        ],
+        [
+          "current_affairs_fan",
+          5
+        ],
+        [
+          "sports_fan",
+          6
+        ],
+        [
+          "entertainment_fan",
+          6
+        ],
+        [
+          "current_affairs_fan",
+          3
+        ]
+      ],
+      "in_band": 4,
+      "out_of": 9,
+      "mean_distance": 0.667
+    }
+  },
+  "without_news": [
+    {
+      "puzzle": "round-1",
+      "solved": 0,
+      "answers": [],
+      "guesses": {
+        "1A": "",
+        "2D": "",
+        "3D": "",
+        "4A": "",
+        "5D": "",
+        "6A": "",
+        "7A": "",
+        "8A": ""
+      }
+    },
+    {
+      "puzzle": "round-2",
+      "solved": 1,
+      "answers": [
+        "INEOS"
+      ],
+      "guesses": {
+        "1D": "INEOS",
+        "2A": "LAVERNE",
+        "2D": "ADELE",
+        "3D": "ABLEMAN",
+        "4A": "",
+        "5D": "",
+        "6A": "",
+        "7A": ""
+      }
+    },
+    {
+      "puzzle": "round-3",
+      "solved": 0,
+      "answers": [],
+      "guesses": {
+        "1D": "",
+        "2A": "",
+        "3D": "",
+        "4D": "",
+        "5A": "",
+        "6D": "",
+        "7A": "",
+        "8A": ""
+      }
+    },
+    {
+      "puzzle": "round-4",
+      "solved": 0,
+      "answers": [],
+      "guesses": {
+        "1D": "",
+        "2D": "",
+        "3A": "",
+        "4D": "",
+        "5D": "",
+        "6D": "",
+        "7A": "",
+        "8A": ""
+      }
+    },
+    {
+      "puzzle": "round-5",
+      "solved": 0,
+      "answers": [],
+      "guesses": {
+        "1A": "",
+        "2D": "",
+        "3A": "",
+        "4D": "",
+        "5D": "",
+        "6A": "",
+        "6D": "",
+        "7A": ""
+      }
+    },
+    {
+      "puzzle": "eval-first-1",
+      "solved": 0,
+      "answers": [],
+      "guesses": {
+        "1D": "",
+        "2D": "",
+        "3D": "",
+        "4A": "",
+        "5D": "",
+        "6D": "",
+        "7A": "",
+        "8A": ""
+      }
+    },
+    {
+      "puzzle": "eval-first-2",
+      "solved": 0,
+      "answers": [],
+      "guesses": {
+        "1A": "",
+        "2D": "",
+        "3A": "",
+        "4D": "",
+        "5D": "",
+        "6D": "",
+        "7A": "",
+        "8A": ""
+      }
+    },
+    {
+      "puzzle": "eval-first-3",
+      "solved": 0,
+      "answers": [],
+      "guesses": {
+        "1D": "",
+        "2D": "",
+        "3A": "",
+        "4A": "",
+        "5D": "",
+        "6D": "",
+        "7A": "",
+        "8A": ""
+      }
+    },
+    {
+      "puzzle": "eval-last-1",
+      "solved": 0,
+      "answers": [],
+      "guesses": {
+        "1D": "",
+        "2D": "",
+        "3D": "",
+        "4A": "",
+        "5D": "",
+        "6A": "",
+        "7D": "",
+        "8A": ""
+      }
+    },
+    {
+      "puzzle": "eval-last-2",
+      "solved": 0,
+      "answers": [],
+      "guesses": {
+        "1A": "",
+        "2D": "",
+        "3D": "",
+        "4A": "",
+        "5D": "",
+        "6A": "",
+        "7A": "",
+        "8A": ""
+      }
+    },
+    {
+      "puzzle": "eval-last-3",
+      "solved": 0,
+      "answers": [],
+      "guesses": {
+        "1D": "",
+        "2A": "",
+        "2D": "",
+        "3A": "",
+        "4D": "",
+        "5D": "",
+        "6A": "",
+        "7A": ""
+      }
+    },
+    {
+      "puzzle": "final-1",
+      "solved": 0,
+      "answers": [],
+      "guesses": {
+        "1A": "",
+        "1D": "",
+        "2D": "",
+        "3A": "",
+        "4D": "",
+        "5A": "",
+        "6A": "",
+        "7A": ""
+      }
+    },
+    {
+      "puzzle": "final-2",
+      "solved": 0,
+      "answers": [],
+      "guesses": {
+        "1D": "",
+        "2A": "",
+        "2D": "",
+        "3D": "",
+        "4A": "",
+        "5D": "",
+        "6D": "",
+        "7A": ""
+      }
+    },
+    {
+      "puzzle": "final-3",
+      "solved": 0,
+      "answers": [],
+      "guesses": {
+        "1A": "",
+        "2D": "",
+        "3D": "",
+        "4D": "",
+        "5A": "",
+        "6D": "",
+        "7A": "",
+        "8A": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,352 @@
+[
+  {
+    "puzzle": "round-1",
+    "policy": 0,
+    "expected": {
+      "sports_fan": 4.0,
+      "entertainment_fan": 4.0,
+      "current_affairs_fan": 4.0
+    },
+    "actual": {
+      "sports_fan": 6,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 7
+    },
+    "headline_answers": 5,
+    "levels": {
+      "1A": "oblique",
+      "2D": "direct",
+      "3D": "direct",
+      "4A": "direct",
+      "5D": "oblique",
+      "6A": "direct",
+      "7A": "direct",
+      "8A": "oblique"
+    }
+  },
+  {
+    "puzzle": "round-2",
+    "policy": 1,
+    "expected": {
+      "sports_fan": 5.2,
+      "entertainment_fan": 5.5,
+      "current_affairs_fan": 5.5
+    },
+    "actual": {
+      "sports_fan": 8,
+      "entertainment_fan": 8,
+      "current_affairs_fan": 8
+    },
+    "headline_answers": 8,
+    "levels": {
+      "1D": "direct",
+      "2A": "oblique",
+      "2D": "oblique",
+      "3D": "oblique",
+      "4A": "direct",
+      "5D": "oblique",
+      "6A": "direct",
+      "7A": "direct"
+    }
+  },
+  {
+    "puzzle": "round-3",
+    "policy": 2,
+    "expected": {
+      "sports_fan": 5.4,
+      "entertainment_fan": 5.2,
+      "current_affairs_fan": 5.4
+    },
+    "actual": {
+      "sports_fan": 6,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 3
+    },
+    "headline_answers": 4,
+    "levels": {
+      "1D": "direct",
+      "2A": "oblique",
+      "3D": "oblique",
+      "4D": "direct",
+      "5A": "oblique",
+      "6D": "oblique",
+      "7A": "direct",
+      "8A": "direct"
+    }
+  },
+  {
+    "puzzle": "round-4",
+    "policy": 3,
+    "expected": {
+      "sports_fan": 5.1,
+      "entertainment_fan": 5.2,
+      "current_affairs_fan": 4.8
+    },
+    "actual": {
+      "sports_fan": 5,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 5
+    },
+    "headline_answers": 3,
+    "levels": {
+      "1D": "oblique",
+      "2D": "oblique",
+      "3A": "oblique",
+      "4D": "oblique",
+      "5D": "oblique",
+      "6D": "oblique",
+      "7A": "oblique",
+      "8A": "oblique"
+    }
+  },
+  {
+    "puzzle": "round-5",
+    "policy": 4,
+    "expected": {
+      "sports_fan": 5.6,
+      "entertainment_fan": 5.3,
+      "current_affairs_fan": 5.1
+    },
+    "actual": {
+      "sports_fan": 8,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 6
+    },
+    "headline_answers": 5,
+    "levels": {
+      "1A": "oblique",
+      "2D": "direct",
+      "3A": "oblique",
+      "4D": "direct",
+      "5D": "oblique",
+      "6A": "oblique",
+      "6D": "direct",
+      "7A": "direct"
+    }
+  },
+  {
+    "puzzle": "eval-first-1",
+    "policy": 0,
+    "expected": {
+      "sports_fan": 4.0,
+      "entertainment_fan": 4.0,
+      "current_affairs_fan": 4.0
+    },
+    "actual": {
+      "sports_fan": 6,
+      "entertainment_fan": 8,
+      "current_affairs_fan": 5
+    },
+    "headline_answers": 6,
+    "levels": {
+      "1D": "oblique",
+      "2D": "oblique",
+      "3D": "direct",
+      "4A": "oblique",
+      "5D": "direct",
+      "6D": "oblique",
+      "7A": "direct",
+      "8A": "direct"
+    }
+  },
+  {
+    "puzzle": "eval-first-2",
+    "policy": 0,
+    "expected": {
+      "sports_fan": 4.0,
+      "entertainment_fan": 4.0,
+      "current_affairs_fan": 4.0
+    },
+    "actual": {
+      "sports_fan": 3,
+      "entertainment_fan": 2,
+      "current_affairs_fan": 4
+    },
+    "headline_answers": 2,
+    "levels": {
+      "1A": "direct",
+      "2D": "oblique",
+      "3A": "oblique",
+      "4D": "oblique",
+      "5D": "direct",
+      "6D": "direct",
+      "7A": "oblique",
+      "8A": "oblique"
+    }
+  },
+  {
+    "puzzle": "eval-first-3",
+    "policy": 0,
+    "expected": {
+      "sports_fan": 4.0,
+      "entertainment_fan": 4.0,
+      "current_affairs_fan": 4.0
+    },
+    "actual": {
+      "sports_fan": 6,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 5
+    },
+    "headline_answers": 6,
+    "levels": {
+      "1D": "oblique",
+      "2D": "direct",
+      "3A": "direct",
+      "4A": "oblique",
+      "5D": "direct",
+      "6D": "direct",
+      "7A": "direct",
+      "8A": "oblique"
+    }
+  },
+  {
+    "puzzle": "eval-last-1",
+    "policy": 5,
+    "expected": {
+      "sports_fan": 5.5,
+      "entertainment_fan": 5.5,
+      "current_affairs_fan": 5.5
+    },
+    "actual": {
+      "sports_fan": 5,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 4
+    },
+    "headline_answers": 5,
+    "levels": {
+      "1D": "direct",
+      "2D": "oblique",
+      "3D": "direct",
+      "4A": "oblique",
+      "5D": "direct",
+      "6A": "direct",
+      "7D": "direct",
+      "8A": "direct"
+    }
+  },
+  {
+    "puzzle": "eval-last-2",
+    "policy": 5,
+    "expected": {
+      "sports_fan": 4.6,
+      "entertainment_fan": 5.2,
+      "current_affairs_fan": 5.2
+    },
+    "actual": {
+      "sports_fan": 4,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 5
+    },
+    "headline_answers": 3,
+    "levels": {
+      "1A": "oblique",
+      "2D": "oblique",
+      "3D": "oblique",
+      "4A": "oblique",
+      "5D": "oblique",
+      "6A": "oblique",
+      "7A": "oblique",
+      "8A": "oblique"
+    }
+  },
+  {
+    "puzzle": "eval-last-3",
+    "policy": 5,
+    "expected": {
+      "sports_fan": 5.5,
+      "entertainment_fan": 5.7,
+      "current_affairs_fan": 5.5
+    },
+    "actual": {
+      "sports_fan": 5,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 3
+    },
+    "headline_answers": 5,
+    "levels": {
+      "1D": "oblique",
+      "2A": "direct",
+      "2D": "direct",
+      "3A": "oblique",
+      "4D": "direct",
+      "5D": "direct",
+      "6A": "direct",
+      "7A": "direct"
+    }
+  },
+  {
+    "puzzle": "final-1",
+    "policy": 5,
+    "expected": {
+      "sports_fan": 5.7,
+      "entertainment_fan": 5.6,
+      "current_affairs_fan": 5.5
+    },
+    "actual": {
+      "sports_fan": 6,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 6
+    },
+    "headline_answers": 5,
+    "levels": {
+      "1A": "direct",
+      "1D": "direct",
+      "2D": "direct",
+      "3A": "direct",
+      "4D": "oblique",
+      "5A": "direct",
+      "6A": "oblique",
+      "7A": "oblique"
+    }
+  },
+  {
+    "puzzle": "final-2",
+    "policy": 5,
+    "expected": {
+      "sports_fan": 5.5,
+      "entertainment_fan": 3.9,
+      "current_affairs_fan": 3.7
+    },
+    "actual": {
+      "sports_fan": 7,
+      "entertainment_fan": 3,
+      "current_affairs_fan": 3
+    },
+    "headline_answers": 2,
+    "levels": {
+      "1D": "oblique",
+      "2A": "direct",
+      "2D": "oblique",
+      "3D": "oblique",
+      "4A": "oblique",
+      "5D": "oblique",
+      "6D": "oblique",
+      "7A": "direct"
+    }
+  },
+  {
+    "puzzle": "final-3",
+    "policy": 5,
+    "expected": {
+      "sports_fan": 5.2,
+      "entertainment_fan": 5.5,
+      "current_affairs_fan": 4.9
+    },
+    "actual": {
+      "sports_fan": 5,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 4
+    },
+    "headline_answers": 4,
+    "levels": {
+      "1A": "oblique",
+      "2D": "direct",
+      "3D": "oblique",
+      "4D": "direct",
+      "5A": "oblique",
+      "6D": "oblique",
+      "7A": "direct",
+      "8A": "oblique"
+    }
+  }
+]
