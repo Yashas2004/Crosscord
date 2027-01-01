@@ -19,17 +19,28 @@ in. The lessons were often just reworded, and I can't show that they helped.
 
 **Did it improve?** Scores are words solved by the sports, entertainment and current affairs fans.
 
-| Round | 1 | 2 | 3 | 4 | 5 | Final-1 | Final-2 | Final-3 |
+| Learning rounds and finals | 1 | 2 | 3 | 4 | 5 | Final-1 | Final-2 | Final-3 |
 |---|---|---|---|---|---|---|---|---|
 | Solved | 6, 4, 7 | 8, 8, 8 | 6, 4, 3 | 5, 5, 5 | 8, 6, 6 | 6, 6, 6 | 7, 3, 3 | 5, 6, 4 |
 
-*Draft: the held-out eval (first against last creator) has not finished, so there is no answer here yet.*
+The fair test is three earlier days that were never used for learning. The first and last creators got the
+same news and the same proposed words.
+
+| Held-out days | Dec 21 | Dec 22 | Dec 23 | In the 5-6 band | Mean distance from it |
+|---|---|---|---|---|---|
+| First creator (v0) | 6, 8, 5 | 3, 2, 4 | 6, 5, 5 | 5 of 9 | 0.89 |
+| Last creator (v5) | 5, 5, 4 | 4, 4, 5 | 5, 6, 3 | 5 of 9 | 0.56 |
+
+The result is mixed. The last creator did not hit the band more often. Its misses were smaller on average:
+four of the nine scores moved closer to the band, two moved further away and three stayed inside it. With
+nine scores this could be chance, so I don't claim that it improved.
 
 **Two stops.** The first run stopped in round 2: a model returned no entertainment words and my code
 accepted the empty list. I made it ask again with the articles split in half. The second run stopped in
 round 5: only 8 words had usable clues and no grid fitted them. I made it ask for more words when no grid
 exists. Each time I restarted from the untrained creator. I made the second fix after seeing rounds 1-4,
 which then replayed identically from the cache. Prompts, models and scoring did not change.
+The eval also stalled once on Groq's daily limit before producing any scores, and completed on a second try.
 
 **How the player is unlike a person.** It remembers everything it reads, reads every headline, never gets
 bored, and knows far more than a typical fan. It is told at once whether each guess is right, and gets one

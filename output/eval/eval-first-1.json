@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-first-1",
+  "news_date": "2026-12-21",
+  "grid": [
+    "###S##W##",
+    "M##M##A##",
+    "ELLIOTT##",
+    "A##T##K#A",
+    "D##H##I#L",
+    "##R###N#O",
+    "#MORRISON",
+    "##O#####S",
+    "ALTMAN##O"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "SMITH",
+      "clue": "This former cabinet minister withdrew from student-facing duties after an investigation into misconduct.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Cambridge University asks chancellor Chris Smith to ‘step back from all official duties’",
+        "url": "https://www.theguardian.com/politics/2026/dec/21/cambridge-university-chancellor-chris-smith-step-back-official-duties",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "WATKINS",
+      "clue": "This player ruled out a January move to a Premier League club.",
+      "topic": "sports",
+      "source": {
+        "title": "Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return",
+        "url": "https://www.theguardian.com/football/2026/dec/21/ollie-watkins-manchester-united-target-al-hilal-january-transfer-window",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "MEAD",
+      "clue": "This player scored her first WSL goal for Manchester City.",
+      "topic": "sports",
+      "source": {
+        "title": "WSL talking points: Mead back among goals as Earps saves another penalty",
+        "url": "https://www.theguardian.com/football/2026/dec/21/wsl-talking-points-beth-mead-mary-earps",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "ELLIOTT",
+      "clue": "This singer lives in a rented bungalow near the Pacific Ocean.",
+      "topic": "entertainment",
+      "source": {
+        "title": "He mentored Dylan, inspired Kerouac and battled a snowstorm with Johnny Cash – is singing cowboy Ramblin’ Jack Elliott finally having his day?",
+        "url": "https://www.theguardian.com/music/2026/dec/21/ramblin-jack-elliott-rodeo-woody-guthrie-bob-dylan",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "ALONSO",
+      "clue": "This manager admitted Chelsea defended softly against Aston Villa.",
+      "topic": "sports",
+      "source": {
+        "title": "‘A soft situation’: Alonso unhappy with Chelsea defending after loss to 10-man Aston Villa",
+        "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-xabi-alonso-unai-emery-reaction",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 3,
+      "answer": "ROOT",
+      "clue": "This player scored a century to help beat a top-ranked side.",
+      "topic": "sports",
+      "source": {
+        "title": "England’s Wanderers win shows power of active coaching and an evolution of Bazball",
+        "url": "https://www.theguardian.com/sport/2026/dec/21/cricket-south-africa-england-first-test-wanderers-coaching-cricket",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "MORRISON",
+      "clue": "This Democratic representative was appointed by Amy Klobuchar to replace her in the Senate.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Amy Klobuchar appoints Representative Kelly Morrison to replace her in Senate",
+        "url": "https://www.theguardian.com/us-news/2026/dec/21/amy-klobuchar-senate-replacement",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "ALTMAN",
+      "clue": "This executive is played by Andrew Garfield in a new film teaser.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Why would I deceive you? How the techlash took over screens in 2026",
+        "url": "https://www.theguardian.com/film/2026/dec/21/how-techlash-took-over-screens-2026",
+        "published_date": "2026-12-21"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "SMITH"
+        },
+        {
+          "word": "2D",
+          "guess": "WATKINS"
+        },
+        {
+          "word": "3D",
+          "guess": "MEAD"
+        },
+        {
+          "word": "5D",
+          "guess": "ALONSO"
+        },
+        {
+          "word": "6D",
+          "guess": "ROOT"
+        },
+        {
+          "word": "7A",
+          "guess": "MORRISON"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "SMITH"
+        },
+        {
+          "word": "2D",
+          "guess": "WATKINS"
+        },
+        {
+          "word": "3D",
+          "guess": "MEAD"
+        },
+        {
+          "word": "4A",
+          "guess": "ELLIOTT"
+        },
+        {
+          "word": "5D",
+          "guess": "ALONSO"
+        },
+        {
+          "word": "7A",
+          "guess": "MORRISON"
+        },
+        {
+          "word": "8A",
+          "guess": "ALTMAN"
+        },
+        {
+          "word": "6D",
+          "guess": "ROOT"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "SMITH"
+        },
+        {
+          "word": "7A",
+          "guess": "MORRISON"
+        },
+        {
+          "word": "2D",
+          "guess": "WATKINS"
+        },
+        {
+          "word": "3D",
+          "guess": "MEAD"
+        },
+        {
+          "word": "5D",
+          "guess": "ALONSO"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

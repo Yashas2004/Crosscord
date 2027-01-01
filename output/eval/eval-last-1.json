@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-last-1",
+  "news_date": "2026-12-21",
+  "grid": [
+    "A###J##M#",
+    "L##BAILEY",
+    "T###C##A#",
+    "M#H#K##D#",
+    "ALONSO###",
+    "N#C#O##R#",
+    "##H#N##O#",
+    "##U####O#",
+    "#ELLIOTT#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "ALTMAN",
+      "clue": "This soon-to-be CEO is played by Andrew Garfield in a new film teaser.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Why would I deceive you? How the techlash took over screens in 2026",
+        "url": "https://www.theguardian.com/film/2026/dec/21/how-techlash-took-over-screens-2026",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "JACKSON",
+      "clue": "This player scored three goals in a six-nil victory for his current club.",
+      "topic": "sports",
+      "source": {
+        "title": "Revitalised Nicolas Jackson ready for Stamford Bridge return with Aston Villa",
+        "url": "https://www.theguardian.com/football/2026/dec/21/premier-league-aston-villa-nicolas-jackson-unai-emery-chelsea",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "MEAD",
+      "clue": "This player scored her first WSL goal for Manchester City against Everton.",
+      "topic": "sports",
+      "source": {
+        "title": "WSL talking points: Mead back among goals as Earps saves another penalty",
+        "url": "https://www.theguardian.com/football/2026/dec/21/wsl-talking-points-beth-mead-mary-earps",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "answer": "BAILEY",
+      "clue": "This youngest judge in Memphis described a prisoner's exoneration as tremendous joy.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Memphis judge gives emotional speech to man released from prison after nearly 20 years for crime he didn’t commit",
+        "url": "https://www.theguardian.com/us-news/2026/dec/19/memphis-judge-speech-man-released-from-prison-20-years",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "HOCHUL",
+      "clue": "This New York governor endorsed Alexandria Ocasio-Cortez for the US Senate race.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "New York governor Kathy Hochul endorses AOC in US Senate race",
+        "url": "https://www.theguardian.com/us-news/2026/dec/21/aoc-senate-race-hochul",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "ALONSO",
+      "clue": "This manager admitted Chelsea were guilty of soft defending against Aston Villa.",
+      "topic": "sports",
+      "source": {
+        "title": "‘A soft situation’: Alonso unhappy with Chelsea defending after loss to 10-man Aston Villa",
+        "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-xabi-alonso-unai-emery-reaction",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 8,
+      "answer": "ROOT",
+      "clue": "This player scored a century to help beat South Africa at the Wanderers.",
+      "topic": "sports",
+      "source": {
+        "title": "England’s Wanderers win shows power of active coaching and an evolution of Bazball",
+        "url": "https://www.theguardian.com/sport/2026/dec/21/cricket-south-africa-england-first-test-wanderers-coaching-cricket",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "ELLIOTT",
+      "clue": "This singer lives in a rented bungalow north of San Francisco near Highway One.",
+      "topic": "entertainment",
+      "source": {
+        "title": "He mentored Dylan, inspired Kerouac and battled a snowstorm with Johnny Cash – is singing cowboy Ramblin’ Jack Elliott finally having his day?",
+        "url": "https://www.theguardian.com/music/2026/dec/21/ramblin-jack-elliott-rodeo-woody-guthrie-bob-dylan",
+        "published_date": "2026-12-21"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "JACKSON"
+        },
+        {
+          "word": "3D",
+          "guess": "MEAD"
+        },
+        {
+          "word": "5D",
+          "guess": "HOCHUL"
+        },
+        {
+          "word": "6A",
+          "guess": "ALONSO"
+        },
+        {
+          "word": "7D",
+          "guess": "ROOT"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "ALTMAN"
+        },
+        {
+          "word": "3D",
+          "guess": "MEAD"
+        },
+        {
+          "word": "5D",
+          "guess": "HOCHUL"
+        },
+        {
+          "word": "6A",
+          "guess": "ALONSO"
+        },
+        {
+          "word": "8A",
+          "guess": "ELLIOTT"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "BAILEY"
+        },
+        {
+          "word": "5D",
+          "guess": "HOCHUL"
+        },
+        {
+          "word": "6A",
+          "guess": "ALONSO"
+        },
+        {
+          "word": "3D",
+          "guess": "MEAD"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

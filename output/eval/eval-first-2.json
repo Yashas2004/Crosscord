@@ -1,0 +1,232 @@
+{
+  "puzzle_id": "eval-first-2",
+  "news_date": "2026-12-22",
+  "grid": [
+    "ANTONELLI",
+    "##Y######",
+    "INTERCEPT",
+    "##L####E#",
+    "D#A#A##N#",
+    "A###B##N#",
+    "V#BURNHAM",
+    "I###I##N#",
+    "SAVELL#T#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "ANTONELLI",
+      "clue": "This Italian driver became world champion-elect in his second Formula One season.",
+      "topic": "sports",
+      "source": {
+        "title": "Year of the young: the wonderkids who ruled the sports world in 2026",
+        "url": "https://www.theguardian.com/sport/2026/dec/22/year-of-the-young-the-wonderkids-who-ruled-the-sports-world-in-2026",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "TYTLA",
+      "clue": "This twenty-eight-year-old fan praised the BBC Two series.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Full marks from me!’ It’s your top TV of 2026",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/22/full-marks-from-me-its-your-top-tv-of-2026",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "INTERCEPT",
+      "clue": "This news site's secure messaging channel was compromised by foreign intelligence agents.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Chinese spies thought to have targeted US news site reporting on national security",
+        "url": "https://www.theguardian.com/technology/2026/dec/22/chinese-spies-the-intercept-us-national-security-hewa-network",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "PENNANT",
+      "clue": "This editor-in-chief started the experimental zine while working as a fashion industry intern.",
+      "topic": "sports",
+      "source": {
+        "title": "Moving the Goalposts",
+        "url": "https://www.theguardian.com/football/2026/dec/22/ten-years-of-season-countering-male-pale-and-stale-of-modern-football-culture",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 1,
+      "answer": "DAVIS",
+      "clue": "This nurse said management moving people around at the last second causes tardiness.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
+        "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 5,
+      "answer": "ABRIL",
+      "clue": "This editor of the Guardian’s Reworked series is writing this week's newsletter.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "AI changed work in 2026 – just not how most predicted",
+        "url": "https://www.theguardian.com/technology/2026/dec/21/ai-changes-work-jobs",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "BURNHAM",
+      "clue": "This leader compared letting children have mobile phones to giving them cigarettes.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Burnham: letting children have mobile phones is like giving them cigarettes",
+        "url": "https://www.theguardian.com/politics/2026/dec/22/burnham-mobile-phones-cigarettes",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "SAVELL",
+      "clue": "This performer stars in the BBC One nostalgia drama.",
+      "topic": "entertainment",
+      "source": {
+        "title": "TV tonight: Oliver Savell is fantastic as teenage diarist Adrian Mole",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/22/tv-tonight-oliver-savell-is-fantastic-as-teenage-diarist-adrian-mole",
+        "published_date": "2026-12-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "ANTONELLI"
+        },
+        {
+          "word": "4D",
+          "guess": "PENNANT"
+        },
+        {
+          "word": "7A",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "8A",
+          "guess": "SAVELL"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 2
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "INTERCEPT"
+        },
+        {
+          "word": "5D",
+          "guess": "DAVIS"
+        },
+        {
+          "word": "6D",
+          "guess": "ABRIL"
+        },
+        {
+          "word": "7A",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

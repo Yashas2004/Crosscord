@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-first-3",
+  "news_date": "2026-12-23",
+  "grid": [
+    "#N######B",
+    "EGGERS##A",
+    "#U######R",
+    "#M#NIJMAN",
+    "#O##R#U#E",
+    "#H##A#R#S",
+    "LAZIO#P##",
+    "####L#H##",
+    "#SODA#Y##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "NGUMOHA",
+      "clue": "This player is described as being in a really good place by his manager.",
+      "topic": "sports",
+      "source": {
+        "title": "Premier League news: Iraola dismisses Ngumoha Bayern links; Arteta wary of rushing Saka",
+        "url": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "BARNES",
+      "clue": "This employee was excited when her rural fertility clinic was acquired by private equity investors.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Private equity sweeps up US fertility clinics – and may push unproven tests for profit",
+        "url": "https://www.theguardian.com/us-news/2026/dec/23/fertility-clinics-private-equity",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "EGGERS",
+      "clue": "This director created a muddy folk horror film set in medieval England.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Werwulf review – Robert Eggers’ muddy, bloody folk-horror rampages through medieval England",
+        "url": "https://www.theguardian.com/film/2026/dec/23/werwulf-movie-review-robert-eggers-aaron-taylor-johnson-lily-rose-depp-willem-dafoe",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 4,
+      "answer": "NIJMAN",
+      "clue": "This player, ranked eleventh, lost to a rival after winning six Players Championship events.",
+      "topic": "sports",
+      "source": {
+        "title": "Michael van Gerwen marches on but more seeds are sent home before Christmas",
+        "url": "https://www.theguardian.com/sport/2026/dec/23/pdc-world-championships-van-gerwen-barry-nijman-searle-woodhouse-heta",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "IRAOLA",
+      "clue": "This manager dismissed concerns that Rio Ngumoha is unsettled at Liverpool.",
+      "topic": "sports",
+      "source": {
+        "title": "Premier League news: Iraola dismisses Ngumoha Bayern links; Arteta wary of rushing Saka",
+        "url": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "MURPHY",
+      "clue": "This Victorian player has never worn the baggy green on home soil.",
+      "topic": "sports",
+      "source": {
+        "title": "Australia’s spin cycle puts Murphy in frame for home Test debut: ‘It has been set and forget’",
+        "url": "https://www.theguardian.com/sport/2026/dec/23/australia-cricket-team-boxing-day-test-todd-murphy-spin-bowling",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "LAZIO",
+      "clue": "This club was knocked out of the Coppa Italia by Mantova four months ago.",
+      "topic": "sports",
+      "source": {
+        "title": "‘Shut up and start pedalling’: Gattuso’s Lazio cast-offs ride to Supercoppa glory",
+        "url": "https://www.theguardian.com/football/2026/dec/23/lazio-revival-gennaro-gattuso-supercoppa-italiana-inter",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "SODA",
+      "clue": "This musician lived at his parents' house while trying to break into the industry.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I feel like a walking miracle’: from Terrigal to Tokyo, Boy Soda closes out the year on a high",
+        "url": "https://www.theguardian.com/music/2026/dec/24/i-feel-like-a-walking-miracle-from-terrigal-to-tokyo-boy-soda-closes-out-the-year-on-a-high",
+        "published_date": "2026-12-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "NGUMOHA"
+        },
+        {
+          "word": "4A",
+          "guess": "NIJMAN"
+        },
+        {
+          "word": "5D",
+          "guess": "IRAOLA"
+        },
+        {
+          "word": "6D",
+          "guess": "MURPHY"
+        },
+        {
+          "word": "7A",
+          "guess": "LAZIO"
+        },
+        {
+          "word": "3A",
+          "guess": "EGGERS"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "EGGERS"
+        },
+        {
+          "word": "5D",
+          "guess": "IRAOLA"
+        },
+        {
+          "word": "6D",
+          "guess": "MURPHY"
+        },
+        {
+          "word": "8A",
+          "guess": "SODA"
+        },
+        {
+          "word": "7A",
+          "guess": "LAZIO"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "DANIEL"
+        },
+        {
+          "word": "3A",
+          "guess": "EGGERS"
+        },
+        {
+          "word": "5D",
+          "guess": "IRAOLA"
+        },
+        {
+          "word": "6D",
+          "guess": "MURPHY"
+        },
+        {
+          "word": "7A",
+          "guess": "LAZIO"
+        },
+        {
+          "word": "8A",
+          "guess": "SODA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

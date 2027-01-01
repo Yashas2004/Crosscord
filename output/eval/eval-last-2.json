@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "eval-last-2",
+  "news_date": "2026-12-22",
+  "grid": [
+    "###SAVELL",
+    "B###N####",
+    "U#TYTLA##",
+    "R###O##D#",
+    "N#KONSTAS",
+    "H###E##V#",
+    "ABRIL##I#",
+    "M###L##S#",
+    "#LEVINE##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "SAVELL",
+      "clue": "This performer stars in the nostalgic adaptation of the famous teenage diary.",
+      "topic": "entertainment",
+      "source": {
+        "title": "TV tonight: Oliver Savell is fantastic as teenage diarist Adrian Mole",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/22/tv-tonight-oliver-savell-is-fantastic-as-teenage-diarist-adrian-mole",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "ANTONELLI",
+      "clue": "This teenager turned twenty in August after securing the championship title.",
+      "topic": "sports",
+      "source": {
+        "title": "Year of the young: the wonderkids who ruled the sports world in 2026",
+        "url": "https://www.theguardian.com/sport/2026/dec/22/year-of-the-young-the-wonderkids-who-ruled-the-sports-world-in-2026",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "BURNHAM",
+      "clue": "This leader included a potential smartphone ban for primary schoolchildren in a ten-year plan.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Burnham: letting children have mobile phones is like giving them cigarettes",
+        "url": "https://www.theguardian.com/politics/2026/dec/22/burnham-mobile-phones-cigarettes",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "TYTLA",
+      "clue": "This viewer from California described the series as a mix of dry wit and magical realism.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Full marks from me!’ It’s your top TV of 2026",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/22/full-marks-from-me-its-your-top-tv-of-2026",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 8,
+      "answer": "DAVIS",
+      "clue": "This healthcare worker noted that staff are often tardy because management moves people at the last second.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
+        "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "KONSTAS",
+      "clue": "This young batter returned to the squad after an eighteen-month absence.",
+      "topic": "sports",
+      "source": {
+        "title": "Australia call up Sam Konstas with Lyon overlooked again in favour of Murphy for Boxing Day Test",
+        "url": "https://www.theguardian.com/sport/2026/dec/22/australia-cricket-sam-konstas-boxing-day-test-squad-todd-murphy",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "ABRIL",
+      "clue": "This journalist is taking over the newsletter to review AI's impact on work in 2026.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "AI changed work in 2026 – just not how most predicted",
+        "url": "https://www.theguardian.com/technology/2026/dec/21/ai-changes-work-jobs",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "LEVINE",
+      "clue": "This filmmaker directed the drama about a player selected in the final round of a twelve-round draft.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Mr Irrelevant review – David Corenswet sports drama has heft and heart",
+        "url": "https://www.theguardian.com/film/2026/dec/22/mr-irrelevant-movie-review-david-corenswet",
+        "published_date": "2026-12-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SAVELL"
+        },
+        {
+          "word": "2D",
+          "guess": "ANTONELLI"
+        },
+        {
+          "word": "3D",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "6A",
+          "guess": "KONSTAS"
+        },
+        {
+          "word": "5D",
+          "guess": "NURSE"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SAVELL"
+        },
+        {
+          "word": "4A",
+          "guess": "KAREN"
+        },
+        {
+          "word": "6A",
+          "guess": "KONSTAS"
+        },
+        {
+          "word": "8A",
+          "guess": "LEVINE"
+        },
+        {
+          "word": "3D",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "5D",
+          "guess": "NURSE"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SAVELL"
+        },
+        {
+          "word": "3D",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "5D",
+          "guess": "DAVIS"
+        },
+        {
+          "word": "7A",
+          "guess": "ABRIL"
+        },
+        {
+          "word": "6A",
+          "guess": "KONSTAS"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}
