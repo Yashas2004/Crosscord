@@ -45,3 +45,23 @@ def test_word_whose_clues_lead_elsewhere_is_dropped(monkeypatch):
 def test_fact_check_must_quote_the_words_own_passage(monkeypatch):
     ready, _ = run(monkeypatch, ["", "", "", ""], ["MARSH", "MARSH", "PERTH", "PERTH"], "from another story")
     assert ready == {}
+
+
+def test_empty_word_list_is_asked_again_in_two_halves(monkeypatch):
+    articles = [{"id": f"a{i}", "topic": "sports", "headline": f"Story {i}", "body": f"{name} won on Friday."}
+                for i, name in enumerate(("Marsh", "Smith", "Jones", "Baker"))]
+    asked = []
+
+    def fake_ask(model, prompt, job):
+        ids = [a["id"] for a in articles if f'"{a["id"]}"' in prompt]
+        asked.append(ids)
+        if len(ids) == 4:
+            return {"words": []}
+        first = next(a for a in articles if a["id"] == ids[0])
+        return {"words": [{"answer": first["body"].split()[0], "kind": "surname", "article_id": first["id"],
+                           "evidence": first["body"]}]}
+
+    monkeypatch.setattr(creator, "ask", fake_ask)
+    found = [word["answer"] for word in creator.propose_words(articles)]
+    assert asked == [["a0", "a1", "a2", "a3"], ["a0", "a1"], ["a2", "a3"]]
+    assert found == ["MARSH", "JONES"]

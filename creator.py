@@ -39,15 +39,25 @@ def create_puzzle(puzzle_id, day, articles, policy, explore, seed):
 
 def propose_words(articles):
     """One call per topic, because a whole day does not fit Groq's tokens-per-minute limit."""
-    template = Path("prompts/propose.txt").read_text(encoding="utf-8")
     proposed = []
     for topic in ("sports", "entertainment", "current_affairs"):
         news = [{"id": a["id"], "headline": a["headline"],
                  "body": " ".join(a["body"].split()[:PROPOSE_WORDS])}
                 for a in articles if a["topic"] == topic and not GRIM.search(a["headline"])]
-        prompt = template.replace("{articles}", json.dumps(news, ensure_ascii=False, indent=1))
-        proposed += ask(PROPOSE_MODEL, prompt, "propose").get("words", [])
+        words = ask_for_words(news)
+        if not words:  # an empty reply would be cached for good, so ask again in two halves
+            half = len(news) // 2
+            words = ask_for_words(news[:half]) + ask_for_words(news[half:])
+        proposed += words
     return check_words(proposed, articles)
+
+
+def ask_for_words(news):
+    if not news:
+        return []
+    prompt = Path("prompts/propose.txt").read_text(encoding="utf-8")
+    prompt = prompt.replace("{articles}", json.dumps(news, ensure_ascii=False, indent=1))
+    return ask(PROPOSE_MODEL, prompt, "propose").get("words", [])
 
 
 def check_words(proposed, articles):
