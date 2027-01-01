@@ -1,6 +1,9 @@
 import json
 from collections import Counter
 
+import pytest
+
+import creator
 from check_puzzle import check
 from creator import check_words, choose_layout, clue_problem, is_half_name
 from grid import find_grids, number
@@ -78,3 +81,31 @@ def test_cell_name_depends_on_what_the_persona_reads():
     word = {"topic": "sports", "in_headline": False}
     assert cell_name("sports_fan", word, "direct") == "full|body|direct"
     assert cell_name("entertainment_fan", word, "direct") == "headlines|body|direct"
+
+
+def run_create_puzzle(monkeypatch, first_words, more_words):
+    """Run create_puzzle with prepared words. Return its words and how often more were requested."""
+    requests = []
+
+    def fake_more(articles):
+        requests.append(1)
+        return more_words
+
+    monkeypatch.setattr(creator, "propose_words", lambda articles: first_words)
+    monkeypatch.setattr(creator, "propose_more_words", fake_more)
+    monkeypatch.setattr(creator, "write_clues", lambda words, articles, policy: list(words))
+    articles = [{"id": f"a{i}", "headline": "h", "url": "http://x", "published_date": "2026-12-18"} for i in range(9)]
+    _, words = creator.create_puzzle("test", "2026-12-18", articles, new_policy(), True, "seed")
+    return words, len(requests)
+
+
+def test_more_words_are_requested_only_when_no_grid_exists(monkeypatch):
+    words, requests = run_create_puzzle(monkeypatch, CANDIDATES, [])
+    assert len(words) == 8 and requests == 0
+    words, requests = run_create_puzzle(monkeypatch, CANDIDATES[:5], CANDIDATES)
+    assert len(words) == 8 and requests == 1
+
+
+def test_it_stops_if_more_words_do_not_help(monkeypatch):
+    with pytest.raises(SystemExit):
+        run_create_puzzle(monkeypatch, CANDIDATES[:5], CANDIDATES[:6])

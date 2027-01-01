@@ -31,7 +31,17 @@ def create_puzzle(puzzle_id, day, articles, policy, explore, seed):
         ready += write_clues([c for c in candidates if c["answer"] not in done], articles, policy)
     in_headline = sum(word["in_headline"] for word in ready)
     print(f"  {len(candidates)} words proposed, {len(ready)} have a good clue ({in_headline} in a headline)")
-    rows, words = number(choose_layout(ready, policy, seed, explore))
+    layout = choose_layout(ready, policy, seed, explore)
+    if not layout:
+        print("  no grid fits these words, asking for more")
+        known = {word["answer"] for word in candidates}
+        extra = [word for word in propose_more_words(articles) if word["answer"] not in known]
+        ready += write_clues(extra, articles, policy)
+        print(f"  {len(extra)} more words proposed, {len(ready)} now have a good clue")
+        layout = choose_layout(ready, policy, seed, explore)
+    if not layout:
+        raise SystemExit("No valid grid found from these words")
+    rows, words = number(layout)
     return build_puzzle(puzzle_id, day, rows, words, articles), words
 
 
@@ -41,15 +51,31 @@ def propose_words(articles):
     """One call per topic, because a whole day does not fit Groq's tokens-per-minute limit."""
     proposed = []
     for topic in ("sports", "entertainment", "current_affairs"):
-        news = [{"id": a["id"], "headline": a["headline"],
-                 "body": " ".join(a["body"].split()[:PROPOSE_WORDS])}
-                for a in articles if a["topic"] == topic and not GRIM.search(a["headline"])]
+        news = news_to_read(articles, topic)
         words = ask_for_words(news)
         if not words:  # an empty reply would be cached for good, so ask again in two halves
-            half = len(news) // 2
-            words = ask_for_words(news[:half]) + ask_for_words(news[half:])
+            words = ask_in_halves(news)
         proposed += words
     return check_words(proposed, articles)
+
+
+def propose_more_words(articles):
+    """Used only when no grid exists: shorter article lists give the model a fresh look."""
+    proposed = []
+    for topic in ("sports", "entertainment", "current_affairs"):
+        proposed += ask_in_halves(news_to_read(articles, topic))
+    return check_words(proposed, articles)
+
+
+def news_to_read(articles, topic):
+    return [{"id": a["id"], "headline": a["headline"],
+             "body": " ".join(a["body"].split()[:PROPOSE_WORDS])}
+            for a in articles if a["topic"] == topic and not GRIM.search(a["headline"])]
+
+
+def ask_in_halves(news):
+    half = len(news) // 2
+    return ask_for_words(news[:half]) + ask_for_words(news[half:])
 
 
 def ask_for_words(news):
@@ -110,10 +136,13 @@ def is_half_name(answer, text, kind):
 # --- step 3: grid ----------------------------------------------------------
 
 def choose_layout(candidates, policy, seed, explore):
-    """Pick the grid and clue levels whose expected solves are closest to the target."""
+    """Pick the grid and clue levels whose expected solves are closest to the target.
+
+    Returns None if these words do not fit together in any grid.
+    """
     layouts = find_grids(candidates, seed)
     if not layouts:
-        raise SystemExit("No valid grid found from these words")
+        return None
 
     known = look_up(policy)
     options = []  # (distance from target, how often its cells were tried, layout, levels)
